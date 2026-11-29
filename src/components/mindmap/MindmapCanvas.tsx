@@ -25,38 +25,50 @@ const MIN_SCALE = 0.35;
 const MAX_SCALE = 2.2;
 
 // Setiap chip membuka satu jalur belajar yang berbeda. Chip aktif selalu diturunkan dari peta yang sedang dibuka.
-const TRACK_CHIPS = [
-  { id: 'curriculum-zero-to-hero-owner', label: 'Mulai dari Nol' },
-  { id: 'curriculum-corporate-strategy-wealth', label: 'Bisnis & Legal' },
-  { id: 'curriculum-bisnis-strategi-moat', label: 'Strategi' },
-  { id: 'curriculum-kerangka-ruang-kuliah', label: 'Kerangka Klasik Kampus' },
-  { id: 'curriculum-trading-teknikal', label: 'Trading Teknikal' },
-  { id: 'curriculum-makro-pebisnis', label: 'Makro untuk Pebisnis' },
-  { id: 'curriculum-pendanaan-usaha', label: 'Pendanaan Usaha' },
-  { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
-  { id: 'curriculum-properti-kpr', label: 'Properti dan KPR' },
-  { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },
-  { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
-  { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
-  { id: 'curriculum-ekonomi-makro-keuangan', label: 'Makroekonomi' },
-  { id: 'curriculum-psikologi-perilaku-keputusan', label: 'Psikologi' },
-  { id: 'curriculum-akuntansi-pemilik-usaha', label: 'Akuntansi' },
-  { id: 'curriculum-unit-economics-harga', label: 'Unit Economics' },
-  { id: 'curriculum-pemasaran-brand', label: 'Pemasaran' },
-  { id: 'curriculum-operasi-stok-rantai-pasok', label: 'Operasi & Stok' },
-  { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
-  { id: 'curriculum-investasi-dasar', label: 'Investasi' },
-  { id: 'curriculum-kasus-bisnis-indonesia', label: 'Kasus Lokal' },
-  { id: 'curriculum-valuasi-keuangan-korporasi', label: 'Valuasi' },
-  { id: 'curriculum-mikroekonomi-manajer', label: 'Mikroekonomi' },
-  { id: 'curriculum-monetisasi-keahlian', label: 'Freelance & Konsultan' },
-  { id: 'curriculum-analisis-data-keputusan', label: 'Analisis Data' },
-  { id: 'curriculum-akuntansi-manajemen', label: 'Akuntansi Manajemen' },
-  { id: 'curriculum-karier-keuangan-konsultasi', label: 'Karier & Wawancara' },
-  { id: 'curriculum-keuangan-pribadi', label: 'Keuangan Pribadi' },
-  { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },
-  { id: 'curriculum-bisnis-digital-ecommerce', label: 'E-commerce' },
-  { id: 'curriculum-pajak-praktis', label: 'Pajak Usaha' },
+const TRACK_GROUPS = [
+  { title: 'Mulai di sini', tracks: [
+    { id: 'curriculum-zero-to-hero-owner', label: 'Mulai dari Nol' },
+    { id: 'curriculum-keuangan-pribadi', label: 'Keuangan Pribadi' },
+  ] },
+  { title: 'Strategi dan bisnis', tracks: [
+    { id: 'curriculum-bisnis-strategi-moat', label: 'Strategi' },
+    { id: 'curriculum-corporate-strategy-wealth', label: 'Bisnis & Legal' },
+    { id: 'curriculum-kerangka-ruang-kuliah', label: 'Kerangka Klasik Kampus' },
+    { id: 'curriculum-pendanaan-usaha', label: 'Pendanaan Usaha' },
+    { id: 'curriculum-kasus-bisnis-indonesia', label: 'Kasus Lokal' },
+  ] },
+  { title: 'Penjualan dan operasi', tracks: [
+    { id: 'curriculum-pemasaran-brand', label: 'Pemasaran' },
+    { id: 'curriculum-bisnis-digital-ecommerce', label: 'E-commerce' },
+    { id: 'curriculum-unit-economics-harga', label: 'Unit Economics' },
+    { id: 'curriculum-operasi-stok-rantai-pasok', label: 'Operasi & Stok' },
+    { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
+    { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
+    { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
+    { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },
+  ] },
+  { title: 'Keuangan dan pajak', tracks: [
+    { id: 'curriculum-akuntansi-pemilik-usaha', label: 'Akuntansi' },
+    { id: 'curriculum-akuntansi-manajemen', label: 'Akuntansi Manajemen' },
+    { id: 'curriculum-pajak-praktis', label: 'Pajak Usaha' },
+    { id: 'curriculum-valuasi-keuangan-korporasi', label: 'Valuasi' },
+    { id: 'curriculum-analisis-data-keputusan', label: 'Analisis Data' },
+  ] },
+  { title: 'Ekonomi dan pasar', tracks: [
+    { id: 'curriculum-mikroekonomi-manajer', label: 'Mikroekonomi' },
+    { id: 'curriculum-ekonomi-makro-keuangan', label: 'Makroekonomi' },
+    { id: 'curriculum-makro-pebisnis', label: 'Makro untuk Pebisnis' },
+    { id: 'curriculum-psikologi-perilaku-keputusan', label: 'Psikologi' },
+    { id: 'curriculum-investasi-dasar', label: 'Investasi' },
+    { id: 'curriculum-trading-teknikal', label: 'Trading Teknikal' },
+    { id: 'curriculum-properti-kpr', label: 'Properti dan KPR' },
+  ] },
+  { title: 'Risiko dan karier', tracks: [
+    { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
+    { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },
+    { id: 'curriculum-monetisasi-keahlian', label: 'Freelance & Konsultan' },
+    { id: 'curriculum-karier-keuangan-konsultasi', label: 'Karier & Wawancara' },
+  ] },
 ];
 
 type Point = { x: number; y: number };
@@ -323,24 +335,31 @@ export const MindmapCanvas: React.FC<MindmapCanvasProps> = ({ data, activeNode, 
           </div>
 
           {showPresets && (
-            <ul className="mt-3 max-h-56 space-y-1 overflow-y-auto rounded-xl bg-white/80 p-1.5 dark:bg-black/20">
-              {TRACK_CHIPS.map((t) => {
-                const isActive = data.id === t.id;
-                return (
-                  <li key={t.id}>
-                    <button
-                      onClick={() => { setShowPresets(false); if (!isActive) onSelectMap(t.id); }}
-                      className={`flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition-colors ${
-                        isActive ? 'bg-[#151517] text-[#FBF9F5] dark:bg-[#FBF9F5] dark:text-[#121214]' : 'text-slate-700 hover:bg-white dark:text-slate-200 dark:hover:bg-white/10'
-                      }`}
-                    >
-                      <span className="min-w-0 flex-1 truncate">{t.label}</span>
-                      {isActive && <Check className="h-4 w-4 shrink-0" />}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
+            <div className="mt-3 max-h-[60vh] space-y-3 overflow-y-auto rounded-xl bg-white/80 p-2 dark:bg-black/20">
+              {TRACK_GROUPS.map((g) => (
+                <section key={g.title} aria-label={g.title}>
+                  <h2 className="px-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-[#7A4D0A] dark:text-[#E9C06B]">{g.title}</h2>
+                  <ul className="space-y-0.5">
+                    {g.tracks.map((t) => {
+                      const isActive = data.id === t.id;
+                      return (
+                        <li key={t.id}>
+                          <button
+                            onClick={() => { setShowPresets(false); if (!isActive) onSelectMap(t.id); }}
+                            className={`flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition-colors ${
+                              isActive ? 'bg-[#151517] text-[#FBF9F5] dark:bg-[#FBF9F5] dark:text-[#121214]' : 'text-slate-700 hover:bg-white dark:text-slate-200 dark:hover:bg-white/10'
+                            }`}
+                          >
+                            <span className="min-w-0 flex-1 truncate">{t.label}</span>
+                            {isActive && <Check className="h-4 w-4 shrink-0" />}
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
+              ))}
+            </div>
           )}
 
           <div className="mt-3 flex items-center justify-between gap-3">
