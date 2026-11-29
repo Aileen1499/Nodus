@@ -24,6 +24,7 @@ import { getMindmapForTopic } from './lib/topicEngine';
 import { StreakCard } from './components/growth/StreakCard';
 import { Greeting } from './components/growth/Greeting';
 import { ReviewDueCard } from './components/growth/ReviewDueCard';
+import { DailyInsight } from './components/growth/DailyInsight';
 import { getRecommendedNode } from './lib/pathLogic';
 import { getCurriculumForQuery, ZERO_TO_HERO_OWNER_CURRICULUM } from './lib/curriculumData';
 
@@ -207,6 +208,7 @@ const AppContent: React.FC = () => {
             <Greeting />
             <StreakCard onContinue={() => { const n = getRecommendedNode(currentMindmap, isNodeMastered); if (n) openReader(n); }} />
             <ReviewDueCard count={dueReviews} onReview={() => setActiveTab('quiz')} />
+            <DailyInsight onOpen={(map, node) => { setCurrentMindmap(map); openReader(node); }} />
           </div>
         )}
         <MindmapCanvas
