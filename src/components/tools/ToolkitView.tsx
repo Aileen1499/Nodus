@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { ArrowLeft, ArrowRight, Calculator, Tag, Wallet, Package, Users, PiggyBank, Scale, Info, Download } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calculator, Tag, Wallet, Package, Users, PiggyBank, Scale, Activity, Info, Download } from 'lucide-react';
 import type { ToolId } from '../../lib/curriculumBuilder';
-import { calcBreakeven, calcCashflow, calcCompound, calcInventory, calcMargin, calcPricing, calcUnit, fmtNum, idr, months, parseNum, parseOpt, pct } from '../../lib/toolMath';
+import { calcBreakeven, calcCashflow, calcCompound, calcInventory, calcMargin, calcPricing, calcStress, calcUnit, fmtNum, idr, months, parseNum, parseOpt, pct } from '../../lib/toolMath';
 import { downloadTemplate } from '../../lib/templates';
 
 interface ToolkitViewProps {
@@ -26,6 +26,7 @@ export const TOOLS: ToolMeta[] = [
   { id: 'cashflow', title: 'Arus Kas & Runway', tagline: 'Berapa bulan kas bertahan dan proyeksi saldo 6 bulan ke depan.', icon: Wallet },
   { id: 'inventory', title: 'Stok & MOQ', tagline: 'Modal yang tertahan di stok minimum order dan kapan kembali jadi kas.', icon: Package },
   { id: 'unit', title: 'CAC, LTV & Churn', tagline: 'Apakah biaya mendapat pelanggan sebanding dengan nilai yang dibawanya.', icon: Users },
+  { id: 'stress', title: 'Uji Tekanan Makro', tagline: 'Seberapa tahan labamu bila rupiah melemah, bunga naik, atau biaya melonjak.', icon: Activity },
   { id: 'compound', title: 'Bunga Majemuk', tagline: 'Proyeksi investasi rutin dengan koreksi inflasi (nilai riil).', icon: PiggyBank },
 ];
 
@@ -386,7 +387,69 @@ const CompoundTool: React.FC = () => {
   );
 };
 
+const StressTool: React.FC = () => {
+  const [revenue, setRevenue] = useState('10000000000');
+  const [cogs, setCogs] = useState('60');
+  const [usd, setUsd] = useState('50');
+  const [opex, setOpex] = useState('2000000000');
+  const [loan, setLoan] = useState('2000000000');
+  const [rate, setRate] = useState('10');
+  const [fx, setFx] = useState('10');
+  const [rise, setRise] = useState('2');
+  const [local, setLocal] = useState('0');
+  const [drop, setDrop] = useState('0');
+  const [pass, setPass] = useState('50');
+  const v = {
+    revenue: parseOpt(revenue), cogsPct: parseNum(cogs), usdSharePct: parseOpt(usd), opex: parseOpt(opex), loan: parseOpt(loan), ratePct: parseOpt(rate),
+    fxPct: parseOpt(fx), rateRisePts: parseOpt(rise), localCostPct: parseOpt(local), salesDropPct: parseOpt(drop), passPct: parseOpt(pass),
+  };
+  const r = calcStress(v);
+  return (
+    <div className="space-y-4">
+      <p className="text-xs font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">Kondisi usahamu sekarang</p>
+      <Grid>
+        <Field label="Omzet per tahun" prefix="Rp" value={revenue} onChange={setRevenue} invalid={bad(v.revenue)} />
+        <Field label="HPP (% dari omzet)" suffix="%" value={cogs} onChange={setCogs} invalid={bad(v.cogsPct)} />
+        <Field label="Porsi HPP terikat dolar" suffix="%" value={usd} onChange={setUsd} invalid={bad(v.usdSharePct)} hint="Bahan impor atau berharga dolar" />
+        <Field label="Biaya operasional per tahun" prefix="Rp" value={opex} onChange={setOpex} invalid={bad(v.opex)} />
+        <Field label="Pinjaman berbunga mengambang" prefix="Rp" value={loan} onChange={setLoan} invalid={bad(v.loan)} />
+        <Field label="Bunga pinjaman saat ini" suffix="%" value={rate} onChange={setRate} invalid={bad(v.ratePct)} />
+      </Grid>
+      <p className="pt-1 text-xs font-bold uppercase tracking-[0.06em] text-slate-500 dark:text-slate-400">Skenario guncangan</p>
+      <Grid>
+        <Field label="Rupiah melemah" suffix="%" value={fx} onChange={setFx} invalid={bad(v.fxPct)} />
+        <Field label="Bunga naik" suffix="poin %" value={rise} onChange={setRise} invalid={bad(v.rateRisePts)} />
+        <Field label="Biaya lokal naik" suffix="%" value={local} onChange={setLocal} invalid={bad(v.localCostPct)} />
+        <Field label="Penjualan turun" suffix="%" value={drop} onChange={setDrop} invalid={bad(v.salesDropPct)} />
+        <Field label="Kenaikan biaya yang bisa dilimpahkan ke harga" suffix="%" value={pass} onChange={setPass} invalid={bad(v.passPct)} hint="Isi dengan jujur. Ini bantalan terbesar." />
+      </Grid>
+      {!r.ok ? <ErrorBox message={r.error} /> : (
+        <>
+          <Grid cols={3}>
+            <Stat label="Laba dasar (sebelum pajak)" value={idr(r.baseProfit)} />
+            <Stat label="Laba pada skenario" value={idr(r.stressProfit)} tone={r.stressProfit < 0 ? 'bad' : 'neutral'} big />
+            <Stat label="Perubahan" value={r.change === null ? '-' : pct(r.change, 1)} tone={r.change !== null && r.change < -25 ? 'bad' : 'neutral'} />
+          </Grid>
+          <Grid>
+            <Stat label="Tambahan biaya bahan" value={idr(r.costRise)} />
+            <Stat label="Tambahan bunga" value={idr(r.interestRise)} />
+          </Grid>
+          {r.stressProfit < 0 ? (
+            <Verdict tone="bad">Pada skenario ini usaha merugi. Siapkan bantalan kas, pemasok cadangan, atau rencana penyesuaian harga sebelum hal itu terjadi.</Verdict>
+          ) : r.fxBreakPct !== null ? (
+            <Verdict tone="good">Pada skenario ini labamu masih positif. Dengan faktor lain tetap, rupiah perlu melemah sekitar {fmtNum(r.fxBreakPct, 0)}% lagi untuk menghabiskan laba.</Verdict>
+          ) : (
+            <Verdict tone="good">Pada skenario ini labamu masih positif dan tidak bergantung pada kurs.</Verdict>
+          )}
+          <Hint>Ini simulasi sederhana: HPP dibagi bagian dolar dan lokal, penjualan yang turun mengecilkan HPP, dan pelimpahan ke harga memulihkan sebagian kenaikan biaya bahan. Bukan ramalan dan bukan nasihat keuangan. Pajak tidak dihitung.</Hint>
+        </>
+      )}
+    </div>
+  );
+};
+
 const RENDER: Record<ToolId, React.FC> = {
+  stress: StressTool,
   margin: MarginTool,
   breakeven: BreakevenTool,
   pricing: PricingTool,
@@ -418,7 +481,7 @@ export const ToolkitView: React.FC<ToolkitViewProps> = ({ initialTool, lockedToo
           {!active && (
             <>
               <p className="max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-                Tujuh kalkulator untuk keputusan nyata: harga, impas, arus kas, stok, pelanggan, dan investasi. Semua angka berjalan di perangkat Anda dan tidak disimpan.
+                Delapan kalkulator untuk keputusan nyata: harga, impas, arus kas, stok, pelanggan, investasi, dan uji tekanan makro. Semua angka berjalan di perangkat Anda dan tidak disimpan.
               </p>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {TOOLS.map((t) => {

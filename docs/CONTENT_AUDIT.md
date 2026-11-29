@@ -63,3 +63,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 1. Jalur Pajak (konsultan pajak) - angka dan tenggat berubah sering.
 2. Ketentuan Layanan & Kebijakan Privasi (konsultan hukum, 1 sesi).
 3. Materi hukum usaha (jalur hukum/zeroToHero).
+
+## Jalur "Ekonomi Makro untuk Pebisnis dan Investor" (mk-1 … mk-10) dan alat Uji Tekanan Makro
+
+- Tidak ada angka terkini (suku bunga, inflasi, kurs, PDB aktual). Semua angka di pelajaran adalah ilustrasi dan diberi label demikian; pembaca diarahkan ke BPS, Bank Indonesia, Kemenkeu, dan S&P Global PMI untuk data terbaru.
+- Klaim yang perlu diverifikasi ulang bila ingin dikuatkan: istilah "Fragile Five" (2013, Morgan Stanley), "Dutch disease" (The Economist, 1977), batas defisit 3% dan utang 60% PDB dalam UU Keuangan Negara.
+- Perhitungan contoh sudah diperiksa ulang secara aritmetika (PDB, pengganda, Fisher, harga obligasi, stress test).
+- Alat Uji Tekanan Makro adalah simulasi sederhana, bukan ramalan dan bukan nasihat keuangan; pajak tidak dihitung. Alat ini Pro (di luar FREE_TOOL_IDS).
+- Belum ditinjau pakar.

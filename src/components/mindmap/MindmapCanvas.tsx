@@ -31,6 +31,7 @@ const TRACK_CHIPS = [
   { id: 'curriculum-bisnis-strategi-moat', label: 'Strategi' },
   { id: 'curriculum-kerangka-ruang-kuliah', label: 'Kerangka Klasik Kampus' },
   { id: 'curriculum-trading-teknikal', label: 'Trading Teknikal' },
+  { id: 'curriculum-makro-pebisnis', label: 'Makro untuk Pebisnis' },
   { id: 'curriculum-ekonomi-makro-keuangan', label: 'Makroekonomi' },
   { id: 'curriculum-psikologi-perilaku-keputusan', label: 'Psikologi' },
   { id: 'curriculum-akuntansi-pemilik-usaha', label: 'Akuntansi' },

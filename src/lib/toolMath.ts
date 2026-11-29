@@ -309,3 +309,49 @@ export function calcCompound(initial: number, monthly: number, ratePct: number, 
   const realAnnual = ((1 + effectiveAnnual / 100) / (1 + inflationPct / 100) - 1) * 100;
   return { ok: true, fv, deposits, growth: fv - deposits, real, effectiveAnnual, realAnnual, months: n };
 }
+
+// ---------- Uji tekanan makro ----------
+export type StressResult =
+  | { ok: false; error: string }
+  | { ok: true; baseProfit: number; stressProfit: number; change: number | null; costRise: number; interestRise: number; passBack: number; fxBreakPct: number | null };
+
+/**
+ * Dampak guncangan makro pada laba tahunan sebelum pajak. HPP dibagi bagian terikat dolar dan bagian lokal;
+ * penjualan turun mengecilkan HPP variabel; pelimpahan ke harga memulihkan sebagian kenaikan biaya bahan.
+ */
+export function calcStress(i: {
+  revenue: number; cogsPct: number; usdSharePct: number; opex: number; loan: number; ratePct: number;
+  fxPct: number; rateRisePts: number; localCostPct: number; salesDropPct: number; passPct: number;
+}): StressResult {
+  const e = firstError([
+    check('Omzet', i.revenue, { min: 0 }),
+    check('HPP', i.cogsPct, { min: 0, max: 100 }),
+    check('Porsi HPP terikat dolar', i.usdSharePct, { min: 0, max: 100 }),
+    check('Biaya operasional', i.opex, { min: 0 }),
+    check('Pinjaman mengambang', i.loan, { min: 0 }),
+    check('Bunga pinjaman', i.ratePct, { min: 0, max: 100 }),
+    check('Pelemahan rupiah', i.fxPct, { min: 0, max: 200 }),
+    check('Kenaikan bunga', i.rateRisePts, { min: 0, max: 50 }),
+    check('Kenaikan biaya lokal', i.localCostPct, { min: 0, max: 200 }),
+    check('Penurunan penjualan', i.salesDropPct, { min: 0, max: 100 }),
+    check('Pelimpahan ke harga', i.passPct, { min: 0, max: 100 }),
+  ]);
+  if (e) return fail(e);
+  const cogs0 = i.revenue * i.cogsPct / 100;
+  const baseProfit = i.revenue - cogs0 - i.opex - i.loan * i.ratePct / 100;
+  const volCogs = cogs0 * (1 - i.salesDropPct / 100);
+  const usd = i.usdSharePct / 100;
+  const cogs1 = volCogs * (usd * (1 + i.fxPct / 100) + (1 - usd) * (1 + i.localCostPct / 100));
+  const costRise = cogs1 - volCogs;
+  const passBack = i.passPct / 100 * costRise;
+  const interest1 = i.loan * (i.ratePct + i.rateRisePts) / 100;
+  const stressProfit = i.revenue * (1 - i.salesDropPct / 100) + passBack - cogs1 - i.opex - interest1;
+  const interestRise = interest1 - i.loan * i.ratePct / 100;
+  const change = baseProfit !== 0 ? (stressProfit - baseProfit) / Math.abs(baseProfit) * 100 : null;
+  // Pelemahan rupiah tambahan yang menghabiskan laba skenario, bila faktor lain tetap.
+  const perFxPct = volCogs * usd * (1 - i.passPct / 100) / 100;
+  const fxBreakPct = stressProfit > 0 && perFxPct > 0 ? stressProfit / perFxPct : null;
+  const all = [baseProfit, stressProfit, costRise, passBack, interestRise];
+  if (!all.every(Number.isFinite)) return fail('Hasil terlalu besar untuk ditampilkan. Kecilkan angka masukan.');
+  return { ok: true, baseProfit, stressProfit, change, costRise, interestRise, passBack, fxBreakPct };
+}

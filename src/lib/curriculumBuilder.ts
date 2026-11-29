@@ -7,7 +7,7 @@
 
 import { DomainType, MindmapData, MindmapEdge, MindmapNode } from '../types';
 
-export type ToolId = 'margin' | 'breakeven' | 'pricing' | 'cashflow' | 'inventory' | 'unit' | 'compound';
+export type ToolId = 'margin' | 'breakeven' | 'pricing' | 'cashflow' | 'inventory' | 'unit' | 'compound' | 'stress';
 
 export interface ChoiceSpec {
   text: string;
