@@ -85,3 +85,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Klaim yang perlu diverifikasi bila ingin dikuatkan: Ricardo 1817 (keunggulan komparatif); HS dari World Customs Organization dengan enam digit seragam; Incoterms diterbitkan ICC (edisi berlaku bisa berganti, makanya kontrak diminta menyebut edisi); UCP 600 oleh ICC untuk L/C; definisi FOB/CIF/DAP/EXW secara ringkas.
 - Hitungan sudah diperiksa: 56 x 1,2 = 67,2 juta (Rp 67.200/unit); 67,2 + 15 + 0,4 = 82,6 juta; 5.000 x 1.000 = Rp 5 juta (6,25%).
 - Belum ditinjau pakar.
+
+## Jalur "Properti dan KPR" (pr-1 … pr-8)
+
+- Tidak ada suku bunga KPR berjalan, tarif pajak (BPHTB/PPN/PPh), batas uang muka, atau aturan pemerintah. Semua angka adalah ilustrasi hitung.
+- Hitungan sudah dijalankan dengan rumus anuitas: Rp 400 juta, 10%, 15 tahun = cicilan Rp 4.298.420, total Rp 773,7 juta, bunga Rp 373,7 juta, sisa pokok setelah 5 tahun Rp 325,3 juta; 20 tahun = Rp 3.860.087, total Rp 926,4 juta; 12% = Rp 4.800.672 (+11,7%). Imbal sewa 36/800 = 4,5%, bersih 3,75%.
+- Perlu diverifikasi bila dikuatkan: endowment effect (Kahneman dan Thaler); jenis hak (SHM, HGB, hak milik satuan rumah susun) dan peran BPN/PPAT; istilah perizinan bangunan (disebut "bisa berubah"); pedoman cicilan sekitar sepertiga penghasilan (dilabeli heuristik, bank berbeda); PPJB dan perlindungan konsumen perumahan.
+- Belum ditinjau pakar.

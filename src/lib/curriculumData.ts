@@ -17,6 +17,7 @@ import { TECHNICAL_CURRICULUM } from './curricula/technical';
 import { MACRO_PRACTICAL_CURRICULUM } from './curricula/macroPractical';
 import { FUNDING_CURRICULUM } from './curricula/funding';
 import { EXPORT_IMPORT_CURRICULUM } from './curricula/exportImport';
+import { PROPERTY_CURRICULUM } from './curricula/property';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -950,6 +951,12 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'properti dan kpr: membeli rumah tanpa terjebak': PROPERTY_CURRICULUM,
+  'properti dan kpr': PROPERTY_CURRICULUM,
+  'properti': PROPERTY_CURRICULUM,
+  'kpr': PROPERTY_CURRICULUM,
+  'rumah': PROPERTY_CURRICULUM,
+  'cicilan rumah': PROPERTY_CURRICULUM,
   'ekspor-impor: dari produk ke pembeli di seberang laut': EXPORT_IMPORT_CURRICULUM,
   'ekspor-impor': EXPORT_IMPORT_CURRICULUM,
   'ekspor impor': EXPORT_IMPORT_CURRICULUM,
