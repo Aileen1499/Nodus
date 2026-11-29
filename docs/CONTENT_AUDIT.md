@@ -92,3 +92,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Hitungan sudah dijalankan dengan rumus anuitas: Rp 400 juta, 10%, 15 tahun = cicilan Rp 4.298.420, total Rp 773,7 juta, bunga Rp 373,7 juta, sisa pokok setelah 5 tahun Rp 325,3 juta; 20 tahun = Rp 3.860.087, total Rp 926,4 juta; 12% = Rp 4.800.672 (+11,7%). Imbal sewa 36/800 = 4,5%, bersih 3,75%.
 - Perlu diverifikasi bila dikuatkan: endowment effect (Kahneman dan Thaler); jenis hak (SHM, HGB, hak milik satuan rumah susun) dan peran BPN/PPAT; istilah perizinan bangunan (disebut "bisa berubah"); pedoman cicilan sekitar sepertiga penghasilan (dilabeli heuristik, bank berbeda); PPJB dan perlindungan konsumen perumahan.
 - Belum ditinjau pakar.
+
+## Jalur "Asuransi Usaha" (as-1 … as-8)
+
+- Tidak ada tarif premi, produk bermerek, peringkat perusahaan, atau aturan pemerintah yang dirinci. Semua angka adalah ilustrasi hitung; isi polis berbeda per produk dan yang berlaku adalah teks polis tertulis.
+- Hitungan diperiksa: own risk 30 - 5 = Rp 25 juta; prinsip proporsional 50% x 200 juta = Rp 100 juta (tidak semua polis memakainya, sudah dinyatakan); 1% x 500 juta = Rp 5 juta.
+- Perlu diverifikasi bila dikuatkan: prinsip kepentingan yang dapat diasuransikan dan itikad baik; kewajiban jaminan sosial pekerja (disebut umum, tanpa pasal); peran OJK sebagai pengawas dan kanal verifikasi; jalur penyelesaian sengketa asuransi.
+- Pelajaran as-5 menegaskan klaim palsu berisiko hukum; tidak ada panduan cara memalsukan klaim.
+- Belum ditinjau pakar.

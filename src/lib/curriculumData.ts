@@ -18,6 +18,7 @@ import { MACRO_PRACTICAL_CURRICULUM } from './curricula/macroPractical';
 import { FUNDING_CURRICULUM } from './curricula/funding';
 import { EXPORT_IMPORT_CURRICULUM } from './curricula/exportImport';
 import { PROPERTY_CURRICULUM } from './curricula/property';
+import { INSURANCE_CURRICULUM } from './curricula/insurance';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -951,6 +952,11 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'asuransi usaha: melindungi modal dari kejutan': INSURANCE_CURRICULUM,
+  'asuransi usaha': INSURANCE_CURRICULUM,
+  'asuransi': INSURANCE_CURRICULUM,
+  'polis': INSURANCE_CURRICULUM,
+  'klaim asuransi': INSURANCE_CURRICULUM,
   'properti dan kpr: membeli rumah tanpa terjebak': PROPERTY_CURRICULUM,
   'properti dan kpr': PROPERTY_CURRICULUM,
   'properti': PROPERTY_CURRICULUM,
