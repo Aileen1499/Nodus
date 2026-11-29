@@ -100,3 +100,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: prinsip kepentingan yang dapat diasuransikan dan itikad baik; kewajiban jaminan sosial pekerja (disebut umum, tanpa pasal); peran OJK sebagai pengawas dan kanal verifikasi; jalur penyelesaian sengketa asuransi.
 - Pelajaran as-5 menegaskan klaim palsu berisiko hukum; tidak ada panduan cara memalsukan klaim.
 - Belum ditinjau pakar.
+
+## Jalur "Manajemen Risiko Usaha" (rk-1 … rk-8)
+
+- Tidak ada aturan, standar sertifikasi, atau produk perangkat lunak tertentu yang disebut sebagai kewajiban. Semua angka adalah ilustrasi hitung.
+- Hitungan diperiksa: 1 miliar - 600 juta = 400 juta; kas 90 juta / biaya tetap 45 juta = 2 bulan; skor 2x5 = 10 dan 4x2 = 8.
+- Perlu diverifikasi bila dikuatkan: Frank Knight 1921 (risiko vs ketidakpastian); pre-mortem oleh Gary Klein (HBR 2007) dan komentar Kahneman; aturan cadangan 3-2-1; kewajiban notifikasi kebocoran data (disebut umum, tanpa pasal).
+- Belum ditinjau pakar.

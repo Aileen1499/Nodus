@@ -36,6 +36,7 @@ const TRACK_CHIPS = [
   { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
   { id: 'curriculum-properti-kpr', label: 'Properti dan KPR' },
   { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },
+  { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
   { id: 'curriculum-ekonomi-makro-keuangan', label: 'Makroekonomi' },
   { id: 'curriculum-psikologi-perilaku-keputusan', label: 'Psikologi' },
   { id: 'curriculum-akuntansi-pemilik-usaha', label: 'Akuntansi' },
