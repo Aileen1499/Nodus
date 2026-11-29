@@ -78,3 +78,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Klaim yang perlu diverifikasi bila ingin dikuatkan: SAFE dikembangkan Y Combinator pada 2013; vesting "beberapa tahun dengan cliff sekitar satu tahun" disebut sebagai kebiasaan, bukan aturan; definisi liquidation preference 1x non-participating.
 - Hitungan sudah diperiksa: 2/10 = 20%; 80% x 80% = 64%; diskon 20% pada Rp 1.000 = Rp 800 (625.000 saham untuk Rp 500 juta); preferensi Rp 2 miliar vs 20% x 5 miliar.
 - Hukum penawaran saham, urunan modal, dan pinjaman antarpihak di Indonesia tidak dibahas rinci. Belum ditinjau pakar.
+
+## Jalur "Ekspor-Impor" (ei-1 … ei-8)
+
+- Tidak ada tarif bea, pajak, aturan larangan/pembatasan, atau kurs nyata. Semua angka (harga, biaya, kurs Rp 16.000 / Rp 15.000) adalah ilustrasi hitung. Pembaca diarahkan ke Bea Cukai, Kementerian Perdagangan, dan forwarder atau penasihat hukum berlisensi.
+- Klaim yang perlu diverifikasi bila ingin dikuatkan: Ricardo 1817 (keunggulan komparatif); HS dari World Customs Organization dengan enam digit seragam; Incoterms diterbitkan ICC (edisi berlaku bisa berganti, makanya kontrak diminta menyebut edisi); UCP 600 oleh ICC untuk L/C; definisi FOB/CIF/DAP/EXW secara ringkas.
+- Hitungan sudah diperiksa: 56 x 1,2 = 67,2 juta (Rp 67.200/unit); 67,2 + 15 + 0,4 = 82,6 juta; 5.000 x 1.000 = Rp 5 juta (6,25%).
+- Belum ditinjau pakar.

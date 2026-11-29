@@ -16,6 +16,7 @@ import { FRAMEWORKS_CURRICULUM } from './curricula/frameworks';
 import { TECHNICAL_CURRICULUM } from './curricula/technical';
 import { MACRO_PRACTICAL_CURRICULUM } from './curricula/macroPractical';
 import { FUNDING_CURRICULUM } from './curricula/funding';
+import { EXPORT_IMPORT_CURRICULUM } from './curricula/exportImport';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -949,6 +950,11 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'ekspor-impor: dari produk ke pembeli di seberang laut': EXPORT_IMPORT_CURRICULUM,
+  'ekspor-impor': EXPORT_IMPORT_CURRICULUM,
+  'ekspor impor': EXPORT_IMPORT_CURRICULUM,
+  'incoterms': EXPORT_IMPORT_CURRICULUM,
+  'letter of credit': EXPORT_IMPORT_CURRICULUM,
   'pendanaan usaha: modal sendiri, utang, dan investor': FUNDING_CURRICULUM,
   'pendanaan usaha': FUNDING_CURRICULUM,
   'pendanaan': FUNDING_CURRICULUM,
@@ -993,8 +999,8 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'warung': LOKAL_CURRICULUM,
   'umkm': LOKAL_CURRICULUM,
   'marketplace': LOKAL_CURRICULUM,
-  'ekspor': LOKAL_CURRICULUM,
-  'impor': LOKAL_CURRICULUM,
+  'ekspor': EXPORT_IMPORT_CURRICULUM,
+  'impor': EXPORT_IMPORT_CURRICULUM,
   'valuasi & keuangan korporasi (level mahasiswa mba)': VALUATION_CURRICULUM,
   'valuasi': VALUATION_CURRICULUM,
   'dcf': VALUATION_CURRICULUM,
