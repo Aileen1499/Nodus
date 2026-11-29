@@ -15,6 +15,7 @@ import { INVESTING_CURRICULUM } from './curricula/investing';
 import { FRAMEWORKS_CURRICULUM } from './curricula/frameworks';
 import { TECHNICAL_CURRICULUM } from './curricula/technical';
 import { MACRO_PRACTICAL_CURRICULUM } from './curricula/macroPractical';
+import { FUNDING_CURRICULUM } from './curricula/funding';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -948,6 +949,13 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'pendanaan usaha: modal sendiri, utang, dan investor': FUNDING_CURRICULUM,
+  'pendanaan usaha': FUNDING_CURRICULUM,
+  'pendanaan': FUNDING_CURRICULUM,
+  'cap table': FUNDING_CURRICULUM,
+  'vesting': FUNDING_CURRICULUM,
+  'runway': FUNDING_CURRICULUM,
+  'term sheet': FUNDING_CURRICULUM,
   'ekonomi makro untuk pebisnis dan investor: dari data ke keputusan': MACRO_PRACTICAL_CURRICULUM,
   'makro untuk pebisnis': MACRO_PRACTICAL_CURRICULUM,
   'uji tekanan': MACRO_PRACTICAL_CURRICULUM,

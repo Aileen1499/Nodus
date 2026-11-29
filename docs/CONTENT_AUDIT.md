@@ -71,3 +71,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perhitungan contoh sudah diperiksa ulang secara aritmetika (PDB, pengganda, Fisher, harga obligasi, stress test).
 - Alat Uji Tekanan Makro adalah simulasi sederhana, bukan ramalan dan bukan nasihat keuangan; pajak tidak dihitung. Alat ini Pro (di luar FREE_TOOL_IDS).
 - Belum ditinjau pakar.
+
+## Jalur "Pendanaan Usaha" (fd-1 … fd-8)
+
+- Semua angka adalah ilustrasi hitung; tidak ada regulasi, pasal, atau suku bunga nyata. Pembaca diarahkan ke OJK, notaris, dan penasihat hukum.
+- Klaim yang perlu diverifikasi bila ingin dikuatkan: SAFE dikembangkan Y Combinator pada 2013; vesting "beberapa tahun dengan cliff sekitar satu tahun" disebut sebagai kebiasaan, bukan aturan; definisi liquidation preference 1x non-participating.
+- Hitungan sudah diperiksa: 2/10 = 20%; 80% x 80% = 64%; diskon 20% pada Rp 1.000 = Rp 800 (625.000 saham untuk Rp 500 juta); preferensi Rp 2 miliar vs 20% x 5 miliar.
+- Hukum penawaran saham, urunan modal, dan pinjaman antarpihak di Indonesia tidak dibahas rinci. Belum ditinjau pakar.
