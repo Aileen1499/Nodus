@@ -20,6 +20,7 @@ import { EXPORT_IMPORT_CURRICULUM } from './curricula/exportImport';
 import { PROPERTY_CURRICULUM } from './curricula/property';
 import { INSURANCE_CURRICULUM } from './curricula/insurance';
 import { RISK_CURRICULUM } from './curricula/riskManagement';
+import { DEALS_CURRICULUM } from './curricula/negotiationDeals';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -953,6 +954,11 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'negosiasi harga dan kesepakatan: menang tanpa merusak hubungan': DEALS_CURRICULUM,
+  'negosiasi harga dan kesepakatan': DEALS_CURRICULUM,
+  'negosiasi harga': DEALS_CURRICULUM,
+  'efek jangkar': DEALS_CURRICULUM,
+  'getting to yes': DEALS_CURRICULUM,
   'manajemen risiko usaha: mengelola yang tak pasti sebelum terjadi': RISK_CURRICULUM,
   'manajemen risiko usaha': RISK_CURRICULUM,
   'manajemen risiko': RISK_CURRICULUM,

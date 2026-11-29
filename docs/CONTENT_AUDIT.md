@@ -107,3 +107,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Hitungan diperiksa: 1 miliar - 600 juta = 400 juta; kas 90 juta / biaya tetap 45 juta = 2 bulan; skor 2x5 = 10 dan 4x2 = 8.
 - Perlu diverifikasi bila dikuatkan: Frank Knight 1921 (risiko vs ketidakpastian); pre-mortem oleh Gary Klein (HBR 2007) dan komentar Kahneman; aturan cadangan 3-2-1; kewajiban notifikasi kebocoran data (disebut umum, tanpa pasal).
 - Belum ditinjau pakar.
+
+## Jalur "Negosiasi Harga dan Kesepakatan" (ng-1 … ng-8)
+
+- Tidak ada klaim afiliasi dengan penulis atau institusi; kerangka dikutip dengan penulis dan tahun. Semua angka adalah ilustrasi hitung. Jalur ini menegaskan kejujuran dan batas etika/hukum (tidak mengajarkan menipu atau mengancam).
+- Hitungan diperiksa: ZOPA Rp 40.000-50.000; 45 juta x 12% x 30/365 = Rp 443.836 (dibulatkan Rp 444 ribu).
+- Perlu diverifikasi bila dikuatkan: Fisher dan Ury, Getting to Yes (1981); Tversky dan Kahneman (1974) tentang jangkar; Galinsky dan Mussweiler (2001) tentang penawar pertama (disebut sebagai kecenderungan); Voss, Never Split the Difference (2016) (disebut bukti ilmiahnya terbatas); Axelrod, The Evolution of Cooperation (1984).
+- Tumpang tindih sebagian dengan jalur "Negosiasi, Penjualan B2B & Kepemimpinan Tim" dan modul ZOPA/BATNA di jalur Psikologi; jalur ini lebih praktis dan berfokus pada perundingan harga.
+- Belum ditinjau pakar.
