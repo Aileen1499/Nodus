@@ -47,6 +47,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-penjualan-copywriting', label: 'Penjualan & Copywriting' },
     { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
     { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
+    { id: 'curriculum-produktivitas-pemilik', label: 'Produktivitas Pemilik' },
     { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },
   ] },
   { title: 'Keuangan dan pajak', tracks: [

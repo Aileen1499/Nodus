@@ -131,3 +131,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Jobs To Be Done (Christensen dan kolega); Levitt, Marketing Myopia (1960); AIDA dikaitkan dengan E. St. Elmo Lewis (akhir abad ke-19); Ogilvy, Confessions of an Advertising Man (1963); Rackham, SPIN Selling (1988).
 - Terhubung ke alat Unit Economics (pj-8). Tumpang tindih sebagian dengan jalur Pemasaran, Negosiasi & Sales, dan Negosiasi Harga.
 - Belum ditinjau pakar.
+
+## Jalur "Produktivitas Pemilik Usaha" (pd-1 … pd-8)
+
+- Semua angka adalah ilustrasi hitung. Bagian energi dan kelelahan kerja ditandai sebagai informasi umum, bukan saran medis, dengan anjuran konsultasi tenaga kesehatan; aturan ketenagakerjaan tidak dirinci.
+- Hitungan diperiksa: 12 juta / 160 = Rp 75.000; 5 jam: 375 ribu - 150 ribu = 225 ribu per minggu (sekitar 11,7 juta setahun); 2 jam x 52 x 75.000 = 7,8 juta (hemat 5,4 juta bila biaya 2,4 juta); rapat 6 x 50.000 = 300 ribu (15,6 juta setahun).
+- Perlu diverifikasi bila dikuatkan: matriks prioritas (dikaitkan dengan Eisenhower, dipopulerkan Covey 1989); Pareto/Juran (80/20 sebagai patokan kasar); Newport, Deep Work (2016); penelitian gangguan oleh Gloria Mark dan kolega (tanpa angka); Schwartz dan Loehr (2003); Gawande, The Checklist Manifesto (2009); WHO ICD-11 mengenai burn-out sebagai fenomena okupasional.
+- Belum ditinjau pakar.

@@ -23,6 +23,7 @@ import { RISK_CURRICULUM } from './curricula/riskManagement';
 import { DEALS_CURRICULUM } from './curricula/negotiationDeals';
 import { BUSINESS_PLAN_CURRICULUM } from './curricula/businessPlan';
 import { SELLING_CURRICULUM } from './curricula/selling';
+import { PRODUCTIVITY_CURRICULUM } from './curricula/productivity';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -956,6 +957,12 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'produktivitas pemilik usaha: waktu, fokus, dan delegasi': PRODUCTIVITY_CURRICULUM,
+  'produktivitas pemilik usaha': PRODUCTIVITY_CURRICULUM,
+  'produktivitas': PRODUCTIVITY_CURRICULUM,
+  'manajemen waktu': PRODUCTIVITY_CURRICULUM,
+  'delegasi': PRODUCTIVITY_CURRICULUM,
+  'deep work': PRODUCTIVITY_CURRICULUM,
   'penjualan dan copywriting: menjual dengan jujur dan jelas': SELLING_CURRICULUM,
   'penjualan dan copywriting': SELLING_CURRICULUM,
   'copywriting': SELLING_CURRICULUM,
