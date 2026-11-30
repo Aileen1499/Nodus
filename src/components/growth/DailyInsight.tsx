@@ -5,6 +5,7 @@ import { MindmapData, MindmapNode } from '../../types';
 import { dailyForToday, readDaily, saveDaily, DailyState } from '../../lib/dailyInsight';
 import { plain } from '../../lib/pathLogic';
 import { SITE_URL } from '../../lib/site';
+import { renderInsightCard } from '../../lib/shareCard';
 import { localDay } from '../../lib/date';
 
 interface Props { onOpen: (map: MindmapData, node: MindmapNode) => void }
@@ -32,6 +33,11 @@ export const DailyInsight: React.FC<Props> = ({ onOpen }) => {
   const share = async () => {
     const text = `Wawasan hari ini di NODUS: ${plain(node.label)}. ${plain(node.summary)} Ayo coba pertanyaannya juga.`;
     try {
+      const blob = await renderInsightCard({ topic: plain(map.topic), title: plain(node.label), summary: plain(node.summary), question: plain(q.question) });
+      if (blob) {
+        const file = new File([blob], 'wawasan-nodus.png', { type: 'image/png' });
+        if (navigator.canShare?.({ files: [file] })) { await navigator.share({ files: [file], text: `${text} ${SITE_URL}`, title: 'NODUS' }); return; }
+      }
       if (navigator.share) await navigator.share({ title: 'NODUS', text, url: SITE_URL });
       else { await navigator.clipboard.writeText(`${text} ${SITE_URL}`); setShared(true); setTimeout(() => setShared(false), 2000); }
     } catch { /* dibatalkan atau tidak didukung */ }

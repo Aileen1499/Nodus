@@ -71,3 +71,87 @@ export const renderScoreCard = async (d: ScoreCardData): Promise<Blob | null> =>
     return null;
   }
 };
+
+export interface InsightCardData {
+  topic: string;
+  title: string;
+  summary: string;
+  question: string;
+}
+
+const wrapLines = (g: CanvasRenderingContext2D, text: string, maxWidth: number, maxLines: number): string[] => {
+  const words = text.trim().split(/\s+/).filter(Boolean);
+  const lines: string[] = [];
+  let line = '';
+  let used = 0;
+  for (const w of words) {
+    const test = line ? `${line} ${w}` : w;
+    if (line && g.measureText(test).width > maxWidth) {
+      lines.push(line);
+      if (lines.length === maxLines) break;
+      line = w;
+    } else line = test;
+    used++;
+  }
+  if (lines.length < maxLines && line) { lines.push(line); used = words.length; }
+  // Terpotong: tandai dengan elipsis pada baris terakhir.
+  if (used < words.length && lines.length > 0) lines[lines.length - 1] = lines[lines.length - 1].replace(/[\s.,;:]+$/, '') + '…';
+  return lines;
+};
+
+/** Kartu "Wawasan hari ini" (PNG): konsep dan pertanyaannya, tanpa jawaban, supaya yang melihat ingin mencoba. */
+export const renderInsightCard = async (d: InsightCardData): Promise<Blob | null> => {
+  try {
+    const W = 1080, H = 1350;
+    const c = document.createElement('canvas');
+    c.width = W; c.height = H;
+    const g = c.getContext('2d');
+    if (!g) return null;
+    try { await (document as Document & { fonts?: FontFaceSet }).fonts?.ready; } catch { /* abaikan */ }
+    const serif = '"Newsreader", Georgia, serif';
+    const sans = '"Plus Jakarta Sans", system-ui, sans-serif';
+
+    g.fillStyle = '#151517'; g.fillRect(0, 0, W, H);
+    const glow = g.createRadialGradient(W * 0.85, 0, 0, W * 0.85, 0, 760);
+    glow.addColorStop(0, 'rgba(227,166,58,0.28)'); glow.addColorStop(1, 'rgba(227,166,58,0)');
+    g.fillStyle = glow; g.fillRect(0, 0, W, H);
+
+    g.textAlign = 'left';
+    g.fillStyle = '#E9C06B'; g.font = `800 34px ${sans}`;
+    g.fillText('N O D U S', 80, 120);
+    g.fillStyle = 'rgba(251,249,245,0.6)'; g.font = `600 26px ${sans}`;
+    g.fillText('WAWASAN HARI INI', 80, 175);
+
+    g.fillStyle = '#E9C06B'; g.font = `700 30px ${sans}`;
+    wrapLines(g, d.topic.toUpperCase(), W - 160, 1).forEach((l) => g.fillText(l, 80, 300));
+
+    g.fillStyle = '#FBF9F5'; g.font = `500 78px ${serif}`;
+    const title = wrapLines(g, d.title, W - 160, 3);
+    title.forEach((l, i) => g.fillText(l, 80, 395 + i * 94));
+
+    let y = 395 + title.length * 94 + 30;
+    g.fillStyle = 'rgba(251,249,245,0.78)'; g.font = `500 34px ${sans}`;
+    wrapLines(g, d.summary, W - 160, 5).forEach((l, i) => g.fillText(l, 80, y + i * 52));
+
+    // Kotak pertanyaan
+    const boxY = 880;
+    g.fillStyle = 'rgba(251,249,245,0.07)';
+    g.beginPath();
+    if (typeof g.roundRect === 'function') g.roundRect(80, boxY, W - 160, 270, 28); else g.rect(80, boxY, W - 160, 270);
+    g.fill();
+    g.fillStyle = '#E9C06B'; g.font = `800 24px ${sans}`;
+    g.fillText('COBA JAWAB', 120, boxY + 60);
+    g.fillStyle = '#FBF9F5'; g.font = `600 36px ${sans}`;
+    wrapLines(g, d.question, W - 240, 4).forEach((l, i) => g.fillText(l, 120, boxY + 120 + i * 50));
+
+    g.fillStyle = 'rgba(251,249,245,0.12)'; g.fillRect(80, 1190, W - 160, 2);
+    g.fillStyle = '#FBF9F5'; g.font = `700 34px ${sans}`;
+    g.fillText('Satu konsep singkat setiap hari.', 80, 1250);
+    g.fillStyle = '#E9C06B'; g.font = `700 30px ${sans}`;
+    g.fillText(`Jawab di ${SITE_HOST}`, 80, 1300);
+
+    return await new Promise<Blob | null>((res) => c.toBlob((b) => res(b), 'image/png'));
+  } catch {
+    return null;
+  }
+};
