@@ -34,6 +34,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-bisnis-strategi-moat', label: 'Strategi' },
     { id: 'curriculum-corporate-strategy-wealth', label: 'Bisnis & Legal' },
     { id: 'curriculum-kerangka-ruang-kuliah', label: 'Kerangka Klasik Kampus' },
+    { id: 'curriculum-rencana-bisnis', label: 'Rencana Bisnis' },
     { id: 'curriculum-pendanaan-usaha', label: 'Pendanaan Usaha' },
     { id: 'curriculum-kasus-bisnis-indonesia', label: 'Kasus Lokal' },
   ] },

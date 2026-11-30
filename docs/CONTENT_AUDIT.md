@@ -115,3 +115,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Fisher dan Ury, Getting to Yes (1981); Tversky dan Kahneman (1974) tentang jangkar; Galinsky dan Mussweiler (2001) tentang penawar pertama (disebut sebagai kecenderungan); Voss, Never Split the Difference (2016) (disebut bukti ilmiahnya terbatas); Axelrod, The Evolution of Cooperation (1984).
 - Tumpang tindih sebagian dengan jalur "Negosiasi, Penjualan B2B & Kepemimpinan Tim" dan modul ZOPA/BATNA di jalur Psikologi; jalur ini lebih praktis dan berfokus pada perundingan harga.
 - Belum ditinjau pakar.
+
+## Jalur "Rencana Bisnis dan Proyeksi" (rb-1 … rb-8)
+
+- Satu contoh kedai fiktif dipakai di semua pelajaran agar angkanya saling nyambung; semua angka adalah ilustrasi hitung, bukan data pasar atau ramalan. Contoh sengaja belum memasukkan gaji pemilik, pajak, dan cicilan, dan itu dinyatakan di pelajaran.
+- Hitungan diperiksa: 1.500 x 6 x 35.000 = Rp 315 juta (10% = 31,5 juta); 30 x 35.000 x 30 = 31,5 juta; impas 12/0,6 = 20 juta (sekitar 572 transaksi, 19 per hari); laba pada 31,5 juta = 6,9 juta; bulan 1-3 = -3 / +1,2 / +6,9 juta; kas terendah -63 juta (+20% cadangan = sekitar 76 juta); penjualan -20% = laba 3,12 juta (turun sekitar 55%).
+- Perlu diverifikasi bila dikuatkan: Business Model Canvas (Osterwalder dan Pigneur, 2010); Lean Canvas (Ash Maurya, 2012); Steve Blank, The Four Steps to the Epiphany (2005); Eric Ries, The Lean Startup (2011).
+- Terhubung ke alat Titik Impas (rb-5) dan Arus Kas (rb-6).
+- Belum ditinjau pakar.
