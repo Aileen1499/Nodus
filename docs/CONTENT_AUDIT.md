@@ -123,3 +123,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Business Model Canvas (Osterwalder dan Pigneur, 2010); Lean Canvas (Ash Maurya, 2012); Steve Blank, The Four Steps to the Epiphany (2005); Eric Ries, The Lean Startup (2011).
 - Terhubung ke alat Titik Impas (rb-5) dan Arus Kas (rb-6).
 - Belum ditinjau pakar.
+
+## Jalur "Penjualan dan Copywriting" (pj-1 … pj-8)
+
+- Semua angka adalah ilustrasi hitung. Jalur ini sengaja menegaskan batas etika: tidak mengajarkan klaim palsu, testimoni rekaan, foto "sebelum dan sesudah" rekayasa, tekanan menyesatkan, atau janji hasil pasti; disebut bahwa itu dapat melanggar aturan perlindungan konsumen dan periklanan (tanpa pasal, disarankan tanya penasihat hukum). Disebut pula kehati-hatian pada data pribadi kontak.
+- Hitungan diperiksa: 500 rb x 6 = 3 juta (hemat 1,8 juta terhadap layanan 1,2 juta); 2 juta / 6 = sekitar 333 ribu; margin 450 ribu - 333 ribu = sekitar 117 ribu.
+- Perlu diverifikasi bila dikuatkan: Jobs To Be Done (Christensen dan kolega); Levitt, Marketing Myopia (1960); AIDA dikaitkan dengan E. St. Elmo Lewis (akhir abad ke-19); Ogilvy, Confessions of an Advertising Man (1963); Rackham, SPIN Selling (1988).
+- Terhubung ke alat Unit Economics (pj-8). Tumpang tindih sebagian dengan jalur Pemasaran, Negosiasi & Sales, dan Negosiasi Harga.
+- Belum ditinjau pakar.

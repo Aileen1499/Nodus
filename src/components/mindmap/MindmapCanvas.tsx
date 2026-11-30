@@ -44,6 +44,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-unit-economics-harga', label: 'Unit Economics' },
     { id: 'curriculum-operasi-stok-rantai-pasok', label: 'Operasi & Stok' },
     { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
+    { id: 'curriculum-penjualan-copywriting', label: 'Penjualan & Copywriting' },
     { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
     { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
     { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },

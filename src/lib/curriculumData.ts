@@ -22,6 +22,7 @@ import { INSURANCE_CURRICULUM } from './curricula/insurance';
 import { RISK_CURRICULUM } from './curricula/riskManagement';
 import { DEALS_CURRICULUM } from './curricula/negotiationDeals';
 import { BUSINESS_PLAN_CURRICULUM } from './curricula/businessPlan';
+import { SELLING_CURRICULUM } from './curricula/selling';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -955,6 +956,11 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'penjualan dan copywriting: menjual dengan jujur dan jelas': SELLING_CURRICULUM,
+  'penjualan dan copywriting': SELLING_CURRICULUM,
+  'copywriting': SELLING_CURRICULUM,
+  'teknik menjual': SELLING_CURRICULUM,
+  'spin selling': SELLING_CURRICULUM,
   'rencana bisnis dan proyeksi: dari ide ke angka yang bisa diuji': BUSINESS_PLAN_CURRICULUM,
   'rencana bisnis': BUSINESS_PLAN_CURRICULUM,
   'business plan': BUSINESS_PLAN_CURRICULUM,
