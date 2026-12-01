@@ -146,3 +146,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: SERVQUAL (Parasuraman, Zeithaml, Berry, 1985/1988); Carlzon, Moments of Truth (1987); McCollough dan Bharadwaj (1992) tentang paradoks pemulihan layanan (sudah dinyatakan diperdebatkan); Reichheld, NPS (HBR 2003) dan kritiknya; Kivetz, Urminsky, Zheng (2006) tentang goal-gradient.
 - Terhubung ke alat Unit Economics (cs-5). Tumpang tindih sebagian dengan jalur Pemasaran dan Unit Economics.
 - Belum ditinjau pakar.
+
+## Jalur "Komunikasi Bisnis" (kb-1 … kb-8)
+
+- Semua angka adalah ilustrasi hitung. Sebagian saran (tujuan satu kalimat, satu gagasan per slide, struktur proposal) adalah kebiasaan praktik, bukan hasil riset, dan dinyatakan demikian. Dokumen yang mengikat secara hukum perlu ditinjau penasihat hukum; kabar berdampak hukum atau keuangan besar disarankan dikonsultasikan lebih dulu.
+- Hitungan diperiksa: 100 ke 102 juta = naik 2%; sumbu batang dari 98 menghasilkan tinggi 2 dan 4 (tampak naik 100%).
+- Perlu diverifikasi bila dikuatkan: Minto, The Pyramid Principle (1987) dan BLUF sebagai praktik militer/jurnalistik; Tufte, The Visual Display of Quantitative Information (1983) tentang integritas grafis; model SBI dari Center for Creative Leadership; Kim Scott, Radical Candor (2017).
+- Tumpang tindih kecil dengan jalur Karier & Wawancara dan Kepemimpinan.
+- Belum ditinjau pakar.

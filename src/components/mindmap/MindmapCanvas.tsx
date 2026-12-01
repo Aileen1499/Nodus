@@ -51,6 +51,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
     { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
     { id: 'curriculum-produktivitas-pemilik', label: 'Produktivitas Pemilik' },
+    { id: 'curriculum-komunikasi-bisnis', label: 'Komunikasi Bisnis' },
     { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },
   ] },
   { title: 'Keuangan dan pajak', tracks: [

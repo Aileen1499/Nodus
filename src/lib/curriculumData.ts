@@ -25,6 +25,7 @@ import { BUSINESS_PLAN_CURRICULUM } from './curricula/businessPlan';
 import { SELLING_CURRICULUM } from './curricula/selling';
 import { PRODUCTIVITY_CURRICULUM } from './curricula/productivity';
 import { CUSTOMER_CARE_CURRICULUM } from './curricula/customerCare';
+import { COMMUNICATION_CURRICULUM } from './curricula/communication';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -958,6 +959,12 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'komunikasi bisnis: menulis, presentasi, dan umpan balik yang jelas': COMMUNICATION_CURRICULUM,
+  'komunikasi bisnis': COMMUNICATION_CURRICULUM,
+  'presentasi': COMMUNICATION_CURRICULUM,
+  'menulis email': COMMUNICATION_CURRICULUM,
+  'prinsip piramida': COMMUNICATION_CURRICULUM,
+  'umpan balik': COMMUNICATION_CURRICULUM,
   'layanan pelanggan dan loyalitas: membuat orang kembali': CUSTOMER_CARE_CURRICULUM,
   'layanan pelanggan dan loyalitas': CUSTOMER_CARE_CURRICULUM,
   'layanan pelanggan': CUSTOMER_CARE_CURRICULUM,
