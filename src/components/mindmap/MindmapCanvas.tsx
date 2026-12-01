@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect, useCallback } from 'react';
+import React, { useState, useRef, useEffect, useCallback, useMemo } from 'react';
 import { MindmapData, MindmapNode } from '../../types';
 import { useUser } from '../../context/UserContext';
 import { useTheme } from '../../context/ThemeContext';
@@ -6,6 +6,8 @@ import { Search, Sparkles, ArrowRight, BookOpen, Layers, Minus, Plus, Check } fr
 import { NodeState, countMastered, getNodeState, getRecommendedNode, plain } from '../../lib/pathLogic';
 import { NodeDetailCard } from './NodeDetailCard';
 import { LearningPath } from './LearningPath';
+import { allMaps } from '../../lib/nodeIndex';
+import { matchesTrack, trackInfo } from '../../lib/trackInfo';
 
 interface MindmapCanvasProps {
   data: MindmapData;
@@ -26,7 +28,7 @@ const MAX_SCALE = 2.2;
 
 // Setiap chip membuka satu jalur belajar yang berbeda. Chip aktif selalu diturunkan dari peta yang sedang dibuka.
 const TRACK_GROUPS = [
-  { title: 'Mulai di sini', tracks: [
+  { title: 'Mulai di sini (untuk pemula)', tracks: [
     { id: 'curriculum-zero-to-hero-owner', label: 'Mulai dari Nol' },
     { id: 'curriculum-keuangan-pribadi', label: 'Keuangan Pribadi' },
   ] },
@@ -128,6 +130,8 @@ export const MindmapCanvas: React.FC<MindmapCanvasProps> = ({ data, activeNode, 
   const [searchInput, setSearchInput] = useState('');
   const [view, setView] = useState<'graph' | 'path'>(() => (typeof window !== 'undefined' && window.innerWidth < 768 ? 'path' : 'graph'));
   const [showPresets, setShowPresets] = useState(false);
+  const [trackQuery, setTrackQuery] = useState('');
+  const trackMaps = useMemo(() => new Map(allMaps().map((m) => [m.id, m])), []);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const [transform, setTransform] = useState({ x: 0, y: 0, scale: 1 });
@@ -339,30 +343,59 @@ export const MindmapCanvas: React.FC<MindmapCanvasProps> = ({ data, activeNode, 
           </div>
 
           {showPresets && (
-            <div className="mt-3 max-h-[60vh] space-y-3 overflow-y-auto rounded-xl bg-white/80 p-2 dark:bg-black/20">
-              {TRACK_GROUPS.map((g) => (
-                <section key={g.title} aria-label={g.title}>
-                  <h2 className="px-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-[#7A4D0A] dark:text-[#E9C06B]">{g.title}</h2>
-                  <ul className="space-y-0.5">
-                    {g.tracks.map((t) => {
-                      const isActive = data.id === t.id;
-                      return (
-                        <li key={t.id}>
-                          <button
-                            onClick={() => { setShowPresets(false); if (!isActive) onSelectMap(t.id); }}
-                            className={`flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition-colors ${
-                              isActive ? 'bg-[#151517] text-[#FBF9F5] dark:bg-[#FBF9F5] dark:text-[#121214]' : 'text-slate-700 hover:bg-white dark:text-slate-200 dark:hover:bg-white/10'
-                            }`}
-                          >
-                            <span className="min-w-0 flex-1 truncate">{t.label}</span>
-                            {isActive && <Check className="h-4 w-4 shrink-0" />}
-                          </button>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </section>
-              ))}
+            <div className="mt-3 rounded-xl bg-white/80 p-2 dark:bg-black/20">
+              <label className="flex items-center gap-2 rounded-lg border border-slate-200/80 bg-white px-3 py-2 dark:border-white/10 dark:bg-white/5">
+                <Search className="h-4 w-4 shrink-0 text-slate-400" />
+                <input
+                  type="search"
+                  value={trackQuery}
+                  onChange={(e) => setTrackQuery(e.target.value)}
+                  aria-label="Cari jalur belajar"
+                  placeholder="Cari jalur, mis. pajak atau negosiasi"
+                  className="min-w-0 flex-1 bg-transparent text-sm text-slate-900 placeholder-slate-400 focus:outline-none dark:text-white"
+                />
+              </label>
+              <div className="mt-2 max-h-[52vh] space-y-3 overflow-y-auto">
+                {(() => {
+                  const groups = TRACK_GROUPS
+                    .map((g) => ({ ...g, tracks: g.tracks.filter((t) => matchesTrack(trackQuery, t.label, trackMaps.get(t.id)?.topic ?? '')) }))
+                    .filter((g) => g.tracks.length > 0);
+                  if (groups.length === 0) return <p className="px-2 py-4 text-center text-sm text-slate-500 dark:text-slate-400">Tidak ada jalur yang cocok. Coba kata lain, atau tutup daftar ini dan ketik topikmu di kolom pencarian utama.</p>;
+                  return groups.map((g) => (
+                    <section key={g.title} aria-label={g.title}>
+                      <h2 className="px-2 pb-1 text-[11px] font-bold uppercase tracking-wider text-[#7A4D0A] dark:text-[#E9C06B]">{g.title}</h2>
+                      <ul className="space-y-0.5">
+                        {g.tracks.map((t) => {
+                          const isActive = data.id === t.id;
+                          const m = trackMaps.get(t.id);
+                          const info = m ? trackInfo(m) : null;
+                          const done = m ? countMastered(m, isNodeMastered) : 0;
+                          return (
+                            <li key={t.id}>
+                              <button
+                                onClick={() => { setShowPresets(false); setTrackQuery(''); if (!isActive) onSelectMap(t.id); }}
+                                className={`flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left transition-colors ${
+                                  isActive ? 'bg-[#151517] text-[#FBF9F5] dark:bg-[#FBF9F5] dark:text-[#121214]' : 'text-slate-700 hover:bg-white dark:text-slate-200 dark:hover:bg-white/10'
+                                }`}
+                              >
+                                <span className="min-w-0 flex-1">
+                                  <span className="block truncate text-sm font-semibold">{t.label}</span>
+                                  {info && (
+                                    <span className={`mt-0.5 block truncate text-[11.5px] ${isActive ? 'opacity-75' : 'text-slate-500 dark:text-slate-400'}`}>
+                                      {info.lessons} pelajaran{info.level ? ` · ${info.level}` : ''}{done > 0 ? ` · ${done} selesai` : ''}
+                                    </span>
+                                  )}
+                                </span>
+                                {isActive && <Check className="h-4 w-4 shrink-0" />}
+                              </button>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </section>
+                  ));
+                })()}
+              </div>
             </div>
           )}
 
