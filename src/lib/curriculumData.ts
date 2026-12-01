@@ -24,6 +24,7 @@ import { DEALS_CURRICULUM } from './curricula/negotiationDeals';
 import { BUSINESS_PLAN_CURRICULUM } from './curricula/businessPlan';
 import { SELLING_CURRICULUM } from './curricula/selling';
 import { PRODUCTIVITY_CURRICULUM } from './curricula/productivity';
+import { CUSTOMER_CARE_CURRICULUM } from './curricula/customerCare';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -957,6 +958,13 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'layanan pelanggan dan loyalitas: membuat orang kembali': CUSTOMER_CARE_CURRICULUM,
+  'layanan pelanggan dan loyalitas': CUSTOMER_CARE_CURRICULUM,
+  'layanan pelanggan': CUSTOMER_CARE_CURRICULUM,
+  'customer service': CUSTOMER_CARE_CURRICULUM,
+  'loyalitas pelanggan': CUSTOMER_CARE_CURRICULUM,
+  'nps': CUSTOMER_CARE_CURRICULUM,
+  'churn': CUSTOMER_CARE_CURRICULUM,
   'produktivitas pemilik usaha: waktu, fokus, dan delegasi': PRODUCTIVITY_CURRICULUM,
   'produktivitas pemilik usaha': PRODUCTIVITY_CURRICULUM,
   'produktivitas': PRODUCTIVITY_CURRICULUM,

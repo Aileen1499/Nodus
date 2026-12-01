@@ -40,6 +40,7 @@ const TRACK_GROUPS = [
   ] },
   { title: 'Penjualan dan operasi', tracks: [
     { id: 'curriculum-pemasaran-brand', label: 'Pemasaran' },
+    { id: 'curriculum-layanan-loyalitas', label: 'Layanan & Loyalitas' },
     { id: 'curriculum-bisnis-digital-ecommerce', label: 'E-commerce' },
     { id: 'curriculum-unit-economics-harga', label: 'Unit Economics' },
     { id: 'curriculum-operasi-stok-rantai-pasok', label: 'Operasi & Stok' },

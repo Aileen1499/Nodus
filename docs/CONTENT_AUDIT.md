@@ -138,3 +138,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Hitungan diperiksa: 12 juta / 160 = Rp 75.000; 5 jam: 375 ribu - 150 ribu = 225 ribu per minggu (sekitar 11,7 juta setahun); 2 jam x 52 x 75.000 = 7,8 juta (hemat 5,4 juta bila biaya 2,4 juta); rapat 6 x 50.000 = 300 ribu (15,6 juta setahun).
 - Perlu diverifikasi bila dikuatkan: matriks prioritas (dikaitkan dengan Eisenhower, dipopulerkan Covey 1989); Pareto/Juran (80/20 sebagai patokan kasar); Newport, Deep Work (2016); penelitian gangguan oleh Gloria Mark dan kolega (tanpa angka); Schwartz dan Loehr (2003); Gawande, The Checklist Manifesto (2009); WHO ICD-11 mengenai burn-out sebagai fenomena okupasional.
 - Belum ditinjau pakar.
+
+## Jalur "Layanan Pelanggan dan Loyalitas" (cs-1 … cs-8)
+
+- Semua angka adalah ilustrasi hitung. Aturan perlindungan konsumen, pelindungan data pribadi, dan ketenagakerjaan disebut secara umum tanpa pasal, dengan saran bertanya ke penasihat.
+- Hitungan diperiksa: NPS 50% - 20% = 30; LTV 50.000 / 0,05 = 1 juta (churn 4% = 1,25 juta, naik 25%); LTV/CAC 1 juta / 300 ribu = sekitar 3,3 dan 1,25 juta / 300 ribu = sekitar 4,2; beli 10 gratis 1 = 1/11 = 9,1%.
+- Perlu diverifikasi bila dikuatkan: SERVQUAL (Parasuraman, Zeithaml, Berry, 1985/1988); Carlzon, Moments of Truth (1987); McCollough dan Bharadwaj (1992) tentang paradoks pemulihan layanan (sudah dinyatakan diperdebatkan); Reichheld, NPS (HBR 2003) dan kritiknya; Kivetz, Urminsky, Zheng (2006) tentang goal-gradient.
+- Terhubung ke alat Unit Economics (cs-5). Tumpang tindih sebagian dengan jalur Pemasaran dan Unit Economics.
+- Belum ditinjau pakar.
