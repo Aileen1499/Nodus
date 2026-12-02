@@ -328,8 +328,8 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'Asset Protection Ring-Fencing: Memilih PT sejak dini mengisolasi risiko tuntutan ganti rugi pelanggan atau gagal bayar vendor agar tidak menyentuh rumah, kendaraan, dan tabungan pendidikan anak pemilik bisnis.',
         },
         caseStudy: {
-          companyOrFigure: 'Peralihan Usaha Kuliner Katering dari Perorangan ke PT Perorangan',
-          story: 'Ibu Ratna memulai katering rumahan atas nama pribadi. Saat melayani pesanan 500 kotak untuk pesta pernikahan, terjadi keracunan massal akibat bahan dari pemasok telur. Keluarga pengantin menuntut ganti rugi Rp 400 juta. Karena belum berbadan hukum PT, rumah tinggal Ibu Ratna terancam disita pengadilan. Sejak kasus itu selesai lewat mediasi berat, ia segera mendaftarkan usahanya sebagai PT Perorangan resmi lewat Kemenkumham untuk membatasi tanggung jawab hukum.',
+          companyOrFigure: 'Ilustrasi: Katering Rumahan dan Pemisahan Harta Usaha',
+          story: 'Ibu Ratna memulai katering rumahan atas nama pribadi. Saat melayani pesanan 500 kotak untuk pesta pernikahan, terjadi keracunan massal akibat bahan dari pemasok telur. Keluarga pengantin menuntut ganti rugi Rp 400 juta. Karena belum berbadan hukum PT, rumah tinggal Ibu Ratna terancam disita pengadilan. Sejak kasus itu selesai lewat mediasi berat, ia segera mendaftarkan usahanya sebagai PT Perorangan resmi lewat Kemenkumham untuk membatasi tanggung jawab hukum. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Jangan menunggu datangnya tuntutan hukum untuk memisahkan harta pribadi Anda dari risiko operasional bisnis.'
         },
         actionableSteps: [
@@ -426,8 +426,8 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'Bankable Identity: NIB bukan sekadar formalitas kertas izin, melainkan syarat mutlak agar badan usaha Anda bisa membuka rekening giro korporat dan mengakses fasilitas pinjaman Kredit Usaha Rakyat (KUR) berbunga rendah.',
         },
         caseStudy: {
-          companyOrFigure: 'Produsen Minuman Herbal UMKM Tembus Pasar Ekspor dengan NIB',
-          story: 'Pak Budi memproduksi jamu herbal di Sukoharjo. Selama bertahun-tahun ia hanya menjual jamu secara offline lokal karena tidak punya izin. Saat mengikuti program pendampingan, ia mendaftarkan usahanya di oss.go.id dengan KBLI 10799 (Industri Produk Makanan Lainnya). NIB terbit hari itu juga. Dengan NIB tersebut, ia berhasil mengurus sertifikat halal BPJPH dan izin edar BPOM, membuka jalan ekspor produknya ke toko kelontong Asia di Australia.',
+          companyOrFigure: 'Ilustrasi: Usaha Herbal Rumahan Mendaftarkan NIB',
+          story: 'Pak Budi memproduksi jamu herbal di Sukoharjo. Selama bertahun-tahun ia hanya menjual jamu secara offline lokal karena tidak punya izin. Saat mengikuti program pendampingan, ia mendaftarkan usahanya di oss.go.id dengan KBLI 10799 (Industri Produk Makanan Lainnya). NIB terbit hari itu juga. Dengan NIB tersebut, ia berhasil mengurus sertifikat halal BPJPH dan izin edar BPOM, membuka jalan ekspor produknya ke toko kelontong Asia di Australia. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Izin usaha resmi adalah pintu gerbang yang mengubah usaha rumahan informal menjadi entitas bisnis berskala internasional.'
         },
         actionableSteps: [
@@ -518,15 +518,15 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
       microContent: {
         mentalModel: 'Separation of Financial Entities & PP No. 55/2022 Tax Incentive',
         analogy: 'Mencampur uang kas bisnis dengan rekening pribadi Anda bagaikan menyambungkan pipa tangki bensin mobil Anda langsung ke bak mandi rumah Anda. Awalnya Anda merasa praktis karena semuanya ada di satu tempat; namun saat terjadi percikan api atau kebocoran, seluruh rumah Anda ikut meledak terbakar. Begitu bisnis Anda beroperasi, Anda harus memperlakukan bisnis Anda sebagai entitas yang mandiri: ia memiliki rekening bank sendiri, dan Anda digaji secara profesional dari rekening tersebut.',
-        academicInsight: 'Berdasarkan Peraturan Pemerintah No. 55/2022, wajib pajak badan (PT) dengan omzet bruto tidak melebihi Rp 4.8 miliar per tahun berhak menggunakan tarif PPh Final UMKM sebesar 0.5% dari peredaran bruto (selama 3-4 tahun pertama). Di sisi hukum korporasi, doktrin *Piercing the Corporate Veil* menegaskan: jika pemilik mencampuradukkan rekening pribadi dengan rekening perusahaan (*Commingling of Funds*), hakim berhak membatalkan perlindungan tanggung jawab terbatas PT dan menyita seluruh harta pribadi pemilik untuk melunasi utang usaha.',
+        academicInsight: 'Berdasarkan Peraturan Pemerintah No. 55/2022, wajib pajak badan (PT) dengan omzet bruto tidak melebihi Rp 4.8 miliar per tahun berhak menggunakan tarif PPh Final UMKM sebesar 0.5% dari peredaran bruto (selama 3-4 tahun pertama). Di sisi hukum korporasi, doktrin *Piercing the Corporate Veil* menegaskan: jika pemilik mencampuradukkan rekening pribadi dengan rekening perusahaan (*Commingling of Funds*), hakim berhak membatalkan perlindungan tanggung jawab terbatas PT dan menyita seluruh harta pribadi pemilik untuk melunasi utang usaha. Peraturan pajak sering berubah: tarif, batas omzet, dan jangka waktu di atas perlu dicek ke sumber resmi (Direktorat Jenderal Pajak) atau konsultan pajak sebelum dipakai.',
         crossDisciplinary: {
           connectionText: 'Kepatuhan Pajak Badan x Disiplin Akuntansi Keuangan',
           domains: ['Pajak', 'Keuangan'],
           insight: 'Audit Readiness: Menjaga pemisahan rekening kas bank sejak transaksi hari pertama membuat pencatatan buku kas Anda bersih, memudahkan pembuatan SPT Tahunan Badan, dan mencegah sanksi denda pajak di masa depan.',
         },
         caseStudy: {
-          companyOrFigure: 'Kasus Pemeriksaan Pajak UMKM Mode Busana di Bandung',
-          story: 'Seorang pemilik butik online meraup omzet Rp 2 miliar per tahun menggunakan rekening tabungan BCA pribadi. Saat kantor pajak (KPP) melakukan pencocokan data rekening perbankan (Automatic Exchange of Information), seluruh aliran dana masuk dianggap sebagai penghasilan pribadi orang pribadi dengan tarif pajak progresif hingga 30% plus denda keterlambatan Rp 250 juta. Jika ia menggunakan badan usaha PT sejak awal dengan tarif PPh Final 0.5%, pajaknya hanya Rp 10 juta per tahun dan sah secara hukum.',
+          companyOrFigure: 'Ilustrasi: Butik Online dan Rekening Pribadi',
+          story: 'Seorang pemilik butik online meraup omzet Rp 2 miliar per tahun menggunakan rekening tabungan BCA pribadi. Saat kantor pajak (KPP) melakukan pencocokan data rekening perbankan (Automatic Exchange of Information), seluruh aliran dana masuk dianggap sebagai penghasilan pribadi orang pribadi dengan tarif pajak progresif hingga 30% plus denda keterlambatan Rp 250 juta. Jika ia menggunakan badan usaha PT sejak awal dengan tarif PPh Final 0.5%, pajaknya hanya Rp 10 juta per tahun dan sah secara hukum. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Gunakan rekening bank resmi atas nama perusahaan dan manfaatkan insentif PPh Final 0.5% untuk menghemat pajak secara legal.'
         },
         actionableSteps: [
@@ -722,8 +722,8 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'Terms of Payment (TOP): Mengamankan tempo pembayaran 30-45 hari dari pemasok sementara Anda menerima pembayaran tunai dari pembeli menciptakan Cash Conversion Cycle negatif (pemasok membiayai modal kerja Anda secara gratis).',
         },
         caseStudy: {
-          companyOrFigure: 'Negosiasi Batch Pertama Merek Kopi Kemasan Lokal',
-          story: 'Seorang pendiri merek kopi cold brew membutuhkan 10.000 botol kaca khusus. Pabrik botol menetapkan MOQ 50.000 botol (senilai Rp 150 juta yang melebihi modal kasnya). Pendiri tersebut bernegosiasi: ia setuju membeli 50.000 botol, namun dengan komitmen kontrak pengiriman bertahap (Call-Off Order): 10.000 botol dikirim dan dibayar bulan ini, dan sisanya disimpan di gudang pabrik untuk dikirim setiap kuartal. Pabrik menyetujui karena volume kontrak tahunannya tercapai, dan pendiri tersebut selamat dari jebakan kehabisan kas likuid.',
+          companyOrFigure: 'Ilustrasi: Negosiasi Pesanan Pertama Botol Kemasan',
+          story: 'Seorang pendiri merek kopi cold brew membutuhkan 10.000 botol kaca khusus. Pabrik botol menetapkan MOQ 50.000 botol (senilai Rp 150 juta yang melebihi modal kasnya). Pendiri tersebut bernegosiasi: ia setuju membeli 50.000 botol, namun dengan komitmen kontrak pengiriman bertahap (Call-Off Order): 10.000 botol dikirim dan dibayar bulan ini, dan sisanya disimpan di gudang pabrik untuk dikirim setiap kuartal. Pabrik menyetujui karena volume kontrak tahunannya tercapai, dan pendiri tersebut selamat dari jebakan kehabisan kas likuid. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Fleksibilitas MOQ dan tempo pembayaran dapat dicapai jika Anda memahami struktur biaya dan kapasitas gudang pihak pemasok.'
         },
         actionableSteps: [

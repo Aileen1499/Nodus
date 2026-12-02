@@ -33,9 +33,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Memilih CV saat omzet masih di bawah Rp 500 juta/tahun memberi efisiensi pajak prive bebas PPh dividen, namun saat skala bisnis melibatkan utang bank miliaran dan tender korporat BUMN, PT adalah syarat mutlak keselamatan aset pribadi.',
         },
         caseStudy: {
-          companyOrFigure: 'Kasus Kepailitan Kontraktor CV di Jawa Timur (2019)',
-          story: 'Sebuah CV konstruksi gagal menyelesaikan proyek jembatan akibat kenaikan harga besi dan dituntut ganti rugi Rp 4.5 miliar. Karena bentuknya CV (Bukan Badan Hukum), pengadilan negeri mengeksekusi lelang rumah tinggal dan tanah warisan milik sekutu komplementer (Direktur CV) karena tanggung jawab hukum CV mengikat hingga seluruh harta pribadi.',
-          takeaway: 'Jangan pernah menandatangani kontrak bernilai miliaran dengan risiko liabilitas tinggi di bawah entitas CV atau Perorangan.'
+          companyOrFigure: 'Ilustrasi: Kontraktor CV Menanggung Utang dengan Harta Pribadi',
+          story: 'Sebuah CV konstruksi gagal menyelesaikan proyek jembatan akibat kenaikan harga besi dan dituntut ganti rugi Rp 4.5 miliar. Karena bentuknya CV (Bukan Badan Hukum), pengadilan negeri mengeksekusi lelang rumah tinggal dan tanah warisan milik sekutu komplementer (Direktur CV) karena tanggung jawab hukum CV mengikat hingga seluruh harta pribadi. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
+          takeaway: 'Pertimbangkan dengan penasihat hukum bentuk badan usaha yang tepat sebelum menandatangani kontrak bernilai besar dengan risiko liabilitas tinggi.'
         },
         actionableSteps: [
           'Evaluasi eksposur liabilitas bisnis Anda: jika potensi tuntutan utang melampaui kekayaan bersih pribadi, segera migrasi dari CV ke PT.',
@@ -132,8 +132,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Mencantumkan terlalu banyak KBLI yang berbeda rumpun industri di satu PT dapat memicu benturan regulasi (misal: perdagangan ritel dilarang dicampur dengan konstruksi berat dalam satu izin OSS).',
         },
         caseStudy: {
-          companyOrFigure: 'Kegagalan Tender Pengadaan Medis Rp 12 Miliar (Jakarta, 2022)',
-          story: 'Sebuah PT penyedia alat kesehatan memenangkan lelang e-Katalog rumah sakit daerah senilai Rp 12 miliar. Namun saat verifikasi berkas kontrak akhir, KBLI di NIB perusahaan terdaftar sebagai KBLI 4659 (Perdagangan Mesin Kantor), bukan KBLI 46691 (Perdagangan Alat Laboratorium Farmasi & Kedokteran) yang membutuhkan Sertifikat Standar Distribusi Alkes (IDAK). Kemenangan dibatalkan seketika dan uang jaminan lelang disita negara.',
+          companyOrFigure: 'Ilustrasi: Tender Gagal karena Kode Usaha (KBLI) Tidak Sesuai',
+          story: 'Sebuah PT penyedia alat kesehatan memenangkan lelang e-Katalog rumah sakit daerah senilai Rp 12 miliar. Namun saat verifikasi berkas kontrak akhir, KBLI di NIB perusahaan terdaftar sebagai KBLI 4659 (Perdagangan Mesin Kantor), bukan KBLI 46691 (Perdagangan Alat Laboratorium Farmasi & Kedokteran) yang membutuhkan Sertifikat Standar Distribusi Alkes (IDAK). Kemenangan dibatalkan seketika dan uang jaminan lelang disita negara. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Sinkronisasi KBLI 5-digit di Akta Notaris dengan persyaratan izin sektoral di OSS RBA adalah fondasi legal tender bernilai tinggi.'
         },
         actionableSteps: [
@@ -433,12 +433,12 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Memberikan tempo pembayaran (TOP) 60 hari tanpa jaminan Bank Garansi kepada distributor baru sama dengan memberikan pinjaman tanpa agunan bernilai ratusan juta rupiah.',
         },
         caseStudy: {
-          companyOrFigure: 'Sengketa Pemutusan Distributor Minuman Energi (MA RI No. 892 K/Pdt/2018)',
-          story: 'Principal multinasional memutus kontrak distributor lokal di Jawa Tengah secara sepihak karena gagal mencapai target kuota penjualan tahunan. Karena draf PKS tidak mencantumkan klausul pelepasan hak Pasal 1266 KUHPerdata, distributor menggugat ke pengadilan dan menuntut ganti rugi pemutusan sepihak senilai Rp 8.2 miliar.',
-          takeaway: 'Selalu cantumkan pengesampingan Pasal 1266 KUHPerdata dalam kontrak bisnis agar pemutusan kerja sama akibat wanprestasi target sah tanpa harus menunggu vonis pengadilan.'
+          companyOrFigure: 'Ilustrasi: Sengketa Pemutusan Kontrak Distributor',
+          story: 'Principal multinasional memutus kontrak distributor lokal di Jawa Tengah secara sepihak karena gagal mencapai target kuota penjualan tahunan. Karena draf PKS tidak mencantumkan klausul pelepasan hak Pasal 1266 KUHPerdata, distributor menggugat ke pengadilan dan menuntut ganti rugi pemutusan sepihak senilai Rp 8.2 miliar. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
+          takeaway: 'Klausul pengakhiran kontrak, termasuk apakah ketentuan Pasal 1266 KUHPerdata dikesampingkan, adalah hal yang lazim dibahas dalam kontrak kemitraan; minta advokat merumuskannya sesuai kasusmu.'
         },
         actionableSteps: [
-          'Pastikan kontrak PKS mencantumkan klausul pelepasan Pasal 1266 dan 1267 KUHPerdata untuk terminasi instan saat terjadi wanprestasi.',
+          'Diskusikan dengan advokat bagaimana klausul pengakhiran dan pengesampingan Pasal 1266 KUHPerdata sebaiknya diatur dalam kontrak kemitraanmu.',
           'Kunci klausul wilayah: larang keras tindakan "cross-docking" atau menjual barang ke luar zona wilayah yang ditetapkan.',
           'Wajibkan agunan berupa Deposito Berjangka atau Bank Garansi senilai 1.5x dari rata-rata plafon kredit tempo (TOP).'
         ],
@@ -487,7 +487,7 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
       quiz: [
         {
           id: 'q-corp-2-2',
-          question: 'Mengapa dalam perjanjian kerjasama distribusi komersial (PKS) di Indonesia, para pengacara korporat selalu mencantumkan klausul "Para pihak sepakat untuk mengesampingkan ketentuan Pasal 1266 Kitab Undang-Undang Hukum Perdata (KUHPerdata)"?',
+          question: 'Mengapa dalam perjanjian kerjasama distribusi komersial (PKS) di Indonesia, para pengacara korporat lazim mencantumkan klausul "Para pihak sepakat untuk mengesampingkan ketentuan Pasal 1266 Kitab Undang-Undang Hukum Perdata (KUHPerdata)"?',
           options: [
             'Agar perusahaan tidak perlu membayar gaji pegawai distributor',
             'Agar jika salah satu pihak wanprestasi (misal: menunggak bayar atau gagal capai target), kontrak kerja sama dapat dibatalkan atau diakhiri seketika tanpa harus menunggu izin atau putusan hakim dari pengadilan',
@@ -635,8 +635,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Menyusun RAB proyek tidak sekadar menjumlahkan semen dan pasir; komponen biaya overhead, Pajak Pertambahan Nilai (PPN), asuransi CAR (Contractor\'s All Risks), dan margin kontingensi risiko 10% wajib dihitung cermat.',
         },
         caseStudy: {
-          companyOrFigure: 'Winner\'s Curse Kontraktor Tol Swasta (2018)',
-          story: 'Kontraktor swasta memotong harga penawaran hingga 28% di bawah HPS demi memenangkan proyek jembatan layang. Saat harga semen dan besi beton dunia melonjak 35%, kontraktor tidak memiliki ruang margin cadangan, pekerjaan terhenti 8 bulan, bank garansi pelaksanaan dicairkan oleh pemilik proyek, dan perusahaan masuk daftar hitam (Blacklist LKPP).',
+          companyOrFigure: 'Ilustrasi: Winner\'s Curse pada Penawaran Proyek',
+          story: 'Kontraktor swasta memotong harga penawaran hingga 28% di bawah HPS demi memenangkan proyek jembatan layang. Saat harga semen dan besi beton dunia melonjak 35%, kontraktor tidak memiliki ruang margin cadangan, pekerjaan terhenti 8 bulan, bank garansi pelaksanaan dicairkan oleh pemilik proyek, dan perusahaan masuk daftar hitam (Blacklist LKPP). Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Jangan pernah membanting harga penawaran di bawah batas keselamatan margin teknis hanya demi gengsi memenangkan lelang.'
         },
         actionableSteps: [
@@ -734,9 +734,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Bahaya paling mematikan bagi kontraktor adalah fenomena "Over-Bill vs Under-Bill": mengakui progres pembayaran lebih cepat dari progres fisik di lapangan sehingga kehabisan kas saat proyek memasuki tahap penyelesaian akhir.',
         },
         caseStudy: {
-          companyOrFigure: 'Tragedi Kontraktor Bangkrut Tanpa SPK Resmi (Surabaya, 2021)',
-          story: 'Kontraktor mengerjakan proyek interior hotel senilai Rp 2.8 miliar hanya berpegang pada janji lisan dan pesan WhatsApp dari direktur pengembang. Saat progres 80%, direktur pengembang diganti dan manajemen baru menolak membayar karena tidak ada SPK resmi bertandatangan basah dan Berita Acara Opname pekerjaan.',
-          takeaway: 'Haram menurunkan satu truk material atau mengerahkan tukang ke lapangan sebelum Surat Perintah Kerja (SPK) resmi ditandatangani di atas meterai.'
+          companyOrFigure: 'Ilustrasi: Mengerjakan Proyek Tanpa SPK Tertulis',
+          story: 'Kontraktor mengerjakan proyek interior hotel senilai Rp 2.8 miliar hanya berpegang pada janji lisan dan pesan WhatsApp dari direktur pengembang. Saat progres 80%, direktur pengembang diganti dan manajemen baru menolak membayar karena tidak ada SPK resmi bertandatangan basah dan Berita Acara Opname pekerjaan. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
+          takeaway: 'Sebaiknya jangan memulai pekerjaan besar sebelum ada kesepakatan tertulis yang jelas, misalnya SPK yang ditandatangani kedua pihak; tanyakan ke penasihat hukum soal bentuk dan meterainya.'
         },
         actionableSteps: [
           'Jangan pernah memulai pekerjaan lapangan tanpa SPK / Surat Perjanjian Kontrak Kerja Konstruksi berkekuatan hukum tetap.',
@@ -833,8 +833,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Prinsip "Pay-When-Paid" atau "Pay-If-Paid" dalam kontrak sub-kontraktor mengisolasi risiko kontraktor utama agar tidak mengalami krisis likuiditas saat pemilik proyek menunda pembayaran termin.',
         },
         caseStudy: {
-          companyOrFigure: 'Klaim Keterlambatan Proyek Pelabuhan Rp 45 Miliar (Makassar, 2020)',
-          story: 'Proyek reklamasi tertunda 90 hari akibat cuaca ekstrem gelombang tinggi dan kenaikan harga solar industri non-subsidi. Kontraktor berhasil terhindar dari denda keterlambatan Rp 2.25 miliar karena secara disiplin mengirimkan Surat Pemberitahuan Force Majeure yang dilengkapi laporan resmi BMKG dalam tenggat waktu 3x24 jam sejak peristiwa terjadi.',
+          companyOrFigure: 'Ilustrasi: Klaim Keterlambatan Proyek dan Pemberitahuan Force Majeure',
+          story: 'Proyek reklamasi tertunda 90 hari akibat cuaca ekstrem gelombang tinggi dan kenaikan harga solar industri non-subsidi. Kontraktor berhasil terhindar dari denda keterlambatan Rp 2.25 miliar karena secara disiplin mengirimkan Surat Pemberitahuan Force Majeure yang dilengkapi laporan resmi BMKG dalam tenggat waktu 3x24 jam sejak peristiwa terjadi. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Hak proteksi hukum (seperti Force Majeure) gugur seketika jika Anda lalai mengirimkan notifikasi tertulis sesuai tenggat waktu kontrak.'
         },
         actionableSteps: [
@@ -929,15 +929,15 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
       microContent: {
         mentalModel: 'Corporate Income Tax Optimization Framework (UU Harmonisasi Peraturan Perpajakan / UU HPP)',
         analogy: 'Negara adalah "mitra tidur" wajib yang memegang saham tanpa menyumbang modal awal bisnis Anda. Setiap akhir tahun buku, mitra ini menagih jatah 22% dari laba bersih kena pajak Anda. Namun undang-undang perpajakan menyediakan "jalan tol resmi" berupa diskon fasilitas 50% bagi perusahaan yang omzetnya belum melampaui batas tertentu.',
-        academicInsight: 'Berdasarkan UU HPP No. 7/2021 dan Pasal 31E UU PPh, wajib pajak badan dalam negeri dengan peredaran bruto (omzet) hingga Rp 50 miliar mendapatkan fasilitas pengurangan tarif sebesar 50% atas Penghasilan Kena Pajak dari bagian omzet sampai dengan Rp 4.8 miliar (tarif efektif menjadi 11%, bukan 22%). Sementara bagi wajib pajak badan baru, tersedia opsi PPh Final 0.5% (PP No. 55/2022) selama 3 tahun untuk PT atau 4 tahun untuk CV.',
+        academicInsight: 'Berdasarkan UU HPP No. 7/2021 dan Pasal 31E UU PPh, wajib pajak badan dalam negeri dengan peredaran bruto (omzet) hingga Rp 50 miliar mendapatkan fasilitas pengurangan tarif sebesar 50% atas Penghasilan Kena Pajak dari bagian omzet sampai dengan Rp 4.8 miliar (tarif efektif menjadi 11%, bukan 22%). Sementara bagi wajib pajak badan baru, tersedia opsi PPh Final 0.5% (PP No. 55/2022) selama 3 tahun untuk PT atau 4 tahun untuk CV. Peraturan pajak sering berubah: tarif, batas omzet, dan jangka waktu di atas perlu dicek ke sumber resmi (Direktorat Jenderal Pajak) atau konsultan pajak sebelum dipakai.',
         crossDisciplinary: {
           connectionText: 'Hukum Perpajakan Korporat x Akuntansi Manajemen Laba Bersih',
           domains: ['Pajak', 'Keuangan'],
           insight: 'Memilih PPh Final 0.5% dari omzet sangat menguntungkan jika margin laba bersih Anda tebal (>20%); sebaliknya jika margin tipis (<2%) atau sedang merugi, tarif normal Pasal 31E jauh lebih hemat karena pajak dihitung dari laba bersih, bukan dari peredaran bruto.',
         },
         caseStudy: {
-          companyOrFigure: 'Penghematan Pajak Legal PT Distribusi Logistik (Bandung, 2023)',
-          story: 'PT logistik beromzet Rp 18 miliar mencatatkan laba kena pajak Rp 1.2 miliar. Konsultan pajak memanfaatkan fasilitas Pasal 31E UU PPh: PPh Badan terutang yang seharusnya Rp 264 juta (22%) berhasil ditekan secara legal menjadi Rp 132 juta (tarif fasilitas 11%), menghemat kas operasional Rp 132 juta secara sah tanpa melanggar undang-undang.',
+          companyOrFigure: 'Ilustrasi: Memanfaatkan Fasilitas Pajak yang Sah',
+          story: 'PT logistik beromzet Rp 18 miliar mencatatkan laba kena pajak Rp 1.2 miliar. Konsultan pajak memanfaatkan fasilitas Pasal 31E UU PPh: PPh Badan terutang yang seharusnya Rp 264 juta (22%) berhasil ditekan secara legal menjadi Rp 132 juta (tarif fasilitas 11%), menghemat kas operasional Rp 132 juta secara sah tanpa melanggar undang-undang. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Kecerdasan memanfaatkan fasilitas insentif perpajakan resmi melipatgandakan arus kas bersih perseroan secara legal.'
         },
         actionableSteps: [
@@ -1035,8 +1035,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Menjadi PKP membuka peluang memenangkan tender korporat B2B dan instansi pemerintah yang mensyaratkan Faktur Pajak sah; namun menuntut disiplin rekonsiliasi PPN bulanan agar tidak terkena denda keterlambatan e-Faktur.',
         },
         caseStudy: {
-          companyOrFigure: 'Denda Pajak Faktur Kadaluwarsa Rp 450 Juta (Jakarta, 2022)',
-          story: 'Perusahaan distributor telat mengunggah (upload) Faktur Pajak Masukan ke sistem DJP melewati batas tanggal 15 bulan berikutnya. Akibatnya, sistem menolak faktur masukan tersebut dan perusahaan tidak bisa mengkreditkan PPN Rp 450 juta yang sudah dibayar ke supplier, terpaksa membayar PPN ganda ke kas negara.',
+          companyOrFigure: 'Ilustrasi: Faktur Pajak Masukan Terlambat Diunggah',
+          story: 'Perusahaan distributor telat mengunggah (upload) Faktur Pajak Masukan ke sistem DJP melewati batas tanggal 15 bulan berikutnya. Akibatnya, sistem menolak faktur masukan tersebut dan perusahaan tidak bisa mengkreditkan PPN Rp 450 juta yang sudah dibayar ke supplier, terpaksa membayar PPN ganda ke kas negara. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Disiplin mengunggah dan memverifikasi QR code Faktur Pajak Masukan secara real-time adalah perlindungan likuiditas kas operasional.'
         },
         actionableSteps: [
@@ -1134,8 +1134,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Memberikan fasilitas kompensasi dalam bentuk natura resmi (PMK 66/2023) menekan PPh Badan perseroan secara legal tanpa membebani PPh 21 karyawan berlebihan.',
         },
         caseStudy: {
-          companyOrFigure: 'Pembongkaran Skandal Faktur Fiktif Rp 98 Miliar (DJP Kemenkeu, 2021)',
-          story: 'Direktur sebuah PT manufaktur tergoda tawaran calo pajak untuk membeli faktur pajak masukan fiktif senilai Rp 98 miliar guna mengklaim restitusi pajak. Sistem integrasi data DJP mendeteksi tidak adanya arus barang riil, pabrik fiktif, dan rekening nominee. Direktur divonis 3 tahun penjara dan denda 3x lipat nilai restitusi (Rp 294 miliar) yang menyita seluruh pabrik dan aset pribadinya.',
+          companyOrFigure: 'Ilustrasi: Bahaya Faktur Pajak Fiktif',
+          story: 'Direktur sebuah PT manufaktur tergoda tawaran calo pajak untuk membeli faktur pajak masukan fiktif senilai Rp 98 miliar guna mengklaim restitusi pajak. Sistem integrasi data DJP mendeteksi tidak adanya arus barang riil, pabrik fiktif, dan rekening nominee. Direktur divonis 3 tahun penjara dan denda 3x lipat nilai restitusi (Rp 294 miliar) yang menyita seluruh pabrik dan aset pribadinya. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Jangan pernah menyentuh faktur pajak palsu; optimalisasi pajak korporat harus bertumpu pada dokumen operasional riil yang sah secara hukum.'
         },
         actionableSteps: [
@@ -1435,8 +1435,8 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Kurator kepailitan dan pengadilan niaga akan menembus tirai perseroan jika ditemukan bukti mutasi rekening bank perusahaan yang digunakan untuk keperluan konsumtif pribadi pemegang saham pengendali.',
         },
         caseStudy: {
-          companyOrFigure: 'Vonis Tanggung Jawab Pribadi Pemegang Saham (Putusan MA No. 343 K/N/2016)',
-          story: 'Sebuah PT properti dinyatakan pailit dan menunggak utang Rp 18 miliar ke ratusan pembeli unit apartemen. Hakim pengadilan niaga membuktikan adanya penarikan kas PT sebesar Rp 6 miliar ke rekening pribadi direktur/pemegang saham mayoritas tanpa dasar dividen yang sah. Hakim menjatuhkan vonis "Piercing the Corporate Veil": seluruh rumah pribadi, tanah, dan rekening bank pribadi pemegang saham disita kurator untuk melunasi utang pembeli.',
+          companyOrFigure: 'Ilustrasi: Tanggung Jawab Pribadi Pemegang Saham atas Pencampuran Harta',
+          story: 'Sebuah PT properti dinyatakan pailit dan menunggak utang Rp 18 miliar ke ratusan pembeli unit apartemen. Hakim pengadilan niaga membuktikan adanya penarikan kas PT sebesar Rp 6 miliar ke rekening pribadi direktur/pemegang saham mayoritas tanpa dasar dividen yang sah. Hakim menjatuhkan vonis "Piercing the Corporate Veil": seluruh rumah pribadi, tanah, dan rekening bank pribadi pemegang saham disita kurator untuk melunasi utang pembeli. Catatan: ini contoh rekaan untuk belajar; nama, tempat, dan angkanya tidak merujuk pada kejadian nyata. Aturan dan tarif dapat berubah, jadi untuk kasusmu tanyakan ke penasihat hukum atau konsultan pajak.',
           takeaway: 'Disiplin pemisahan rekening bank dan pencatatan transaksi akuntansi adalah syarat mutlak agar perlindungan hukum PT tidak runtuh.'
         },
         actionableSteps: [

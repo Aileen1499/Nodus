@@ -178,3 +178,10 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: segitiga proyek (asal istilah); teknik PERT (estimasi tiga titik, bobot 1-4-1); matriks RACI; earned value (disebut secara umum, tanpa rumus lengkap); istilah scope creep; Gantt.
 - Terhubung ke kalkulator Arus Kas (mp-5). Tumpang tindih sebagian dengan jalur Produktivitas Pemilik, Rencana Bisnis, dan Pengambilan Keputusan (planning fallacy).
 - Belum ditinjau pakar.
+
+## Tinjauan keamanan konten kurikulum lama (Desember 2026)
+
+- Ditemukan: dua file kurikulum lama (corporateCurriculum.ts, zeroToHeroCurriculum.ts) memuat studi kasus komposit (nama, kota, tahun, nilai rupiah, dan dua nomor putusan MA) yang ditulis seperti kejadian nyata, satu atribusi ke DJP Kemenkeu, serta beberapa kalimat nasihat hukum yang absolut ("Selalu cantumkan ... Pasal 1266", "Haram ...", "Jangan pernah ...").
+- Diperbaiki: 14 studi kasus anonim diberi judul "Ilustrasi: ...", nomor putusan, kota/tahun, dan atribusi DJP dihapus, dan teks kasus diberi catatan "contoh rekaan; nama, tempat, dan angka tidak merujuk pada kejadian nyata; tanyakan ke penasihat". Nasihat absolut dilunakkan menjadi saran konsultasi ke advokat. Dua pelajaran pajak (PP 55/2022, Pasal 31E) diberi peringatan bahwa tarif dan batas perlu dicek ke sumber resmi.
+- Tidak diubah: studi kasus tokoh/perusahaan nyata (Steve Jobs 1985, Dropbox, Michael Dell, Alphabet 2015, Berkshire, Wal-Mart, Indomie, Teh Botol Sosro, Le Minerale, Mayora/Enseval). Fakta rincinya belum diverifikasi ulang; perlu dicek sebelum peluncuran.
+- Audit otomatis (skrip lokal): 47 peta, 360 pelajaran; tidak ada ID ganda, indeks jawaban kuis valid, tiap skenario punya tepat satu pilihan terbaik, semua garis penghubung valid.
