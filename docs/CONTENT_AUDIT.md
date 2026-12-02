@@ -154,3 +154,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Minto, The Pyramid Principle (1987) dan BLUF sebagai praktik militer/jurnalistik; Tufte, The Visual Display of Quantitative Information (1983) tentang integritas grafis; model SBI dari Center for Creative Leadership; Kim Scott, Radical Candor (2017).
 - Tumpang tindih kecil dengan jalur Karier & Wawancara dan Kepemimpinan.
 - Belum ditinjau pakar.
+
+## Jalur "Berpikir Kritis dan Pengambilan Keputusan Usaha" (dt-1 … dt-8)
+
+- Semua angka dan peluang adalah ilustrasi hitung (tebakan terinformasi, bukan data). Bukan nasihat keuangan atau hukum; kontrak mengikat disarankan ditinjau penasihat hukum, dan keputusan yang bisa mengancam kelangsungan usaha disarankan dikonsultasikan.
+- Hitungan diperiksa: renovasi lanjut 25 - 20 = +5 juta vs alternatif 28 - 20 = +8 juta (selisih 3 juta; biaya tenggelam 30 juta diabaikan); proyek 15 - 20 = -5 juta; nilai harapan 0,4 x 30 - 0,6 x 10 = +6 juta; taruhan B 0,5 x 40 - 0,5 x 60 = -10 juta; rasio waktu 5 / 3 = sekitar 1,67; skor pemasok A 7,05, B 7,55, C 6,6 (bobot 40/35/25) dan A 7,4, B 7,0, C 7,4 (bobot 60/20/20); 70% x 10 kasus = sekitar 7 berhasil.
+- Perlu diverifikasi bila dikuatkan: lima mengapa dikaitkan dengan Taiichi Ohno (Toyota); Arkes dan Blumer (1985) tentang sunk cost; pembedaan keputusan satu arah/dua arah oleh Jeff Bezos dalam surat pemegang saham Amazon (tahun surat); Kahneman dan Lovallo (1993) tentang sudut pandang luar; Janis (1972) tentang groupthink; Annie Duke, Thinking in Bets (2018); Baron dan Hershey (1988) tentang bias hasil.
+- Tumpang tindih sebagian dengan jalur Manajemen Risiko (pre-mortem, risiko), Psikologi Perilaku (bias), dan Kepemimpinan.
+- Belum ditinjau pakar.

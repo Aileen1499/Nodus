@@ -26,6 +26,7 @@ import { SELLING_CURRICULUM } from './curricula/selling';
 import { PRODUCTIVITY_CURRICULUM } from './curricula/productivity';
 import { CUSTOMER_CARE_CURRICULUM } from './curricula/customerCare';
 import { COMMUNICATION_CURRICULUM } from './curricula/communication';
+import { DECISION_CURRICULUM } from './curricula/decisionMaking';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -959,6 +960,13 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'berpikir kritis dan pengambilan keputusan usaha': DECISION_CURRICULUM,
+  'pengambilan keputusan': DECISION_CURRICULUM,
+  'berpikir kritis': DECISION_CURRICULUM,
+  'keputusan bisnis': DECISION_CURRICULUM,
+  'biaya peluang': DECISION_CURRICULUM,
+  'sunk cost': DECISION_CURRICULUM,
+  'nilai harapan': DECISION_CURRICULUM,
   'komunikasi bisnis: menulis, presentasi, dan umpan balik yang jelas': COMMUNICATION_CURRICULUM,
   'komunikasi bisnis': COMMUNICATION_CURRICULUM,
   'presentasi': COMMUNICATION_CURRICULUM,

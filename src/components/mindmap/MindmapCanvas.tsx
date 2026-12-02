@@ -72,6 +72,7 @@ const TRACK_GROUPS = [
   ] },
   { title: 'Risiko dan karier', tracks: [
     { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
+    { id: 'curriculum-keputusan-bisnis', label: 'Pengambilan Keputusan' },
     { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },
     { id: 'curriculum-monetisasi-keahlian', label: 'Freelance & Konsultan' },
     { id: 'curriculum-karier-keuangan-konsultasi', label: 'Karier & Wawancara' },
