@@ -162,3 +162,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: lima mengapa dikaitkan dengan Taiichi Ohno (Toyota); Arkes dan Blumer (1985) tentang sunk cost; pembedaan keputusan satu arah/dua arah oleh Jeff Bezos dalam surat pemegang saham Amazon (tahun surat); Kahneman dan Lovallo (1993) tentang sudut pandang luar; Janis (1972) tentang groupthink; Annie Duke, Thinking in Bets (2018); Baron dan Hershey (1988) tentang bias hasil.
 - Tumpang tindih sebagian dengan jalur Manajemen Risiko (pre-mortem, risiko), Psikologi Perilaku (bias), dan Kepemimpinan.
 - Belum ditinjau pakar.
+
+## Jalur "Literasi Spreadsheet untuk Pemilik Usaha" (ss-1 … ss-8)
+
+- Semua angka adalah ilustrasi hitung. Pelajaran tidak terikat satu aplikasi; nama fungsi (SUM, SUMIF, VLOOKUP, XLOOKUP, IFERROR) ada di Excel dan Google Sheets, tetapi ketersediaan (mis. XLOOKUP di versi lama) dan nama menu bergantung pada aplikasi, dan teks menyarankan memeriksa dokumentasi. Bukan nasihat akuntansi, pajak, atau hukum. Data pelanggan disebut sebagai data pribadi (pelindungan data disebut umum, tanpa pasal).
+- Hitungan diperiksa: diskon 10% dari 200.000 = 180.000 (15% = 170.000); SUMIF Kopi 25+25+25 = 75.000, COUNTIF 3, total 75+18+30 = 123 ribu = 25+18+25+30+25; model: kontribusi 20.000-12.000 = 8.000, x1.000 = 8 juta, laba 5 juta; volume 800 = 6,4 juta - 3 juta = 3,4 juta; titik impas 3.000.000 / 8.000 = 375 unit.
+- Perlu diverifikasi bila dikuatkan: Wickham, "Tidy Data" (Journal of Statistical Software, 2014); riset kesalahan spreadsheet oleh Raymond Panko (disebut umum, tanpa angka); sintaks fungsi per aplikasi.
+- Terhubung ke kalkulator Titik Impas (ss-7). Tumpang tindih sebagian dengan jalur Analisis Data dan Akuntansi Manajemen.
+- Belum ditinjau pakar.

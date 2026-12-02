@@ -60,6 +60,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-pajak-praktis', label: 'Pajak Usaha' },
     { id: 'curriculum-valuasi-keuangan-korporasi', label: 'Valuasi' },
     { id: 'curriculum-analisis-data-keputusan', label: 'Analisis Data' },
+    { id: 'curriculum-literasi-spreadsheet', label: 'Spreadsheet' },
   ] },
   { title: 'Ekonomi dan pasar', tracks: [
     { id: 'curriculum-mikroekonomi-manajer', label: 'Mikroekonomi' },
