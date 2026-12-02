@@ -170,3 +170,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Wickham, "Tidy Data" (Journal of Statistical Software, 2014); riset kesalahan spreadsheet oleh Raymond Panko (disebut umum, tanpa angka); sintaks fungsi per aplikasi.
 - Terhubung ke kalkulator Titik Impas (ss-7). Tumpang tindih sebagian dengan jalur Analisis Data dan Akuntansi Manajemen.
 - Belum ditinjau pakar.
+
+## Jalur "Manajemen Proyek Sederhana" (mp-1 … mp-8)
+
+- Semua angka adalah ilustrasi hitung. Jalur ini bukan persiapan ujian sertifikasi dan tidak mengklaim afiliasi dengan lembaga mana pun. Persentase cadangan (10%) dinyatakan sebagai patokan kasar kebiasaan praktik. Kontrak dengan kontraktor atau vendor disarankan ditinjau penasihat hukum.
+- Hitungan diperiksa: PERT (2 + 4x4 + 12) / 6 = 5 hari; jalur A-B-D = 2+3+2 = 7, A-C-D = 2+5+2 = 9 (kritis), kelonggaran B = 2, C telat 1 hari = 10 hari; anggaran 10+15+8+4 = 37 juta + 10% (3,7) = 40,7 juta; kemajuan 8/20 = 40% vs rencana 50% = rasio 0,8; tambahan 3 hari / 20 hari = 15%.
+- Perlu diverifikasi bila dikuatkan: segitiga proyek (asal istilah); teknik PERT (estimasi tiga titik, bobot 1-4-1); matriks RACI; earned value (disebut secara umum, tanpa rumus lengkap); istilah scope creep; Gantt.
+- Terhubung ke kalkulator Arus Kas (mp-5). Tumpang tindih sebagian dengan jalur Produktivitas Pemilik, Rencana Bisnis, dan Pengambilan Keputusan (planning fallacy).
+- Belum ditinjau pakar.

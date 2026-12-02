@@ -28,6 +28,7 @@ import { CUSTOMER_CARE_CURRICULUM } from './curricula/customerCare';
 import { COMMUNICATION_CURRICULUM } from './curricula/communication';
 import { DECISION_CURRICULUM } from './curricula/decisionMaking';
 import { SPREADSHEET_CURRICULUM } from './curricula/spreadsheetLiteracy';
+import { PROJECT_CURRICULUM } from './curricula/projectManagement';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -961,6 +962,12 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'brand': MARKETING_CURRICULUM,
   'branding': MARKETING_CURRICULUM,
   'kerangka klasik ruang kuliah bisnis: strategi, ekonomi & pasar modal': FRAMEWORKS_CURRICULUM,
+  'manajemen proyek sederhana: dari ide sampai selesai tepat waktu': PROJECT_CURRICULUM,
+  'manajemen proyek': PROJECT_CURRICULUM,
+  'proyek': PROJECT_CURRICULUM,
+  'jalur kritis': PROJECT_CURRICULUM,
+  'gantt': PROJECT_CURRICULUM,
+  'scope creep': PROJECT_CURRICULUM,
   'literasi spreadsheet untuk pemilik usaha: dari tabel rapi sampai model sederhana': SPREADSHEET_CURRICULUM,
   'literasi spreadsheet': SPREADSHEET_CURRICULUM,
   'spreadsheet': SPREADSHEET_CURRICULUM,
