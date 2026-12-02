@@ -231,9 +231,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Memegang jabatan Direktur Utama tidak menjamin kendali permanen; jika Anda hanya memegang 30% saham dan investor memegang 70%, investor dapat mencopot jabatan Anda kapan saja melalui RUPS Luar Biasa (RUPSLB).',
         },
         caseStudy: {
-          companyOrFigure: 'Steve Jobs Dipecat dari Apple oleh Dewan Direksi (1985)',
-          story: 'Steve Jobs mendatangkan John Sculley sebagai CEO Apple. Ketika terjadi perselisihan strategi Macintosh vs Apple II, Dewan Komisaris berpihak pada Sculley dan mencopot Jobs dari operasional Apple. Jobs baru kembali 12 tahun kemudian setelah mendirikan NeXT dan Pixar.',
-          takeaway: 'Pisahkan kepemilikan saham ekuitas dengan jabatan manajemen; kendali sejati korporasi berakar pada hak suara di RUPS.'
+          companyOrFigure: 'Steve Jobs Kehilangan Peran Operasional di Apple (1985)',
+          story: 'Steve Jobs ikut membawa John Sculley menjadi CEO Apple. Dalam perselisihan tentang arah perusahaan pada 1985, dewan direksi mendukung Sculley, sehingga Jobs kehilangan peran operasionalnya dan beberapa bulan kemudian mengundurkan diri untuk mendirikan NeXT. Ia kembali ke Apple pada 1997 setelah Apple mengakuisisi NeXT. Menurut sejumlah sumber, Apple secara formal tidak memecatnya. Sumber: kajian sejarah Apple, misalnya Cult of Mac dan Fortune.',
+          takeaway: 'Kepemilikan saham dan jabatan manajemen adalah dua hal berbeda; siapa yang mengendalikan arah perusahaan bergantung pada hak suara pemegang saham dan dukungan dewan.'
         },
         actionableSteps: [
           'Susun Perjanjian Pemegang Saham (Shareholders Agreement / SHA) di luar anggaran dasar standar untuk mengatur hak penolakan pertama (Right of First Refusal).',
@@ -334,9 +334,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Bisnis distribusi adalah bisnis perputaran modal bervolume raksasa dengan margin tipis; keunggulan bersaing distributor bertumpu pada kecepatan perputaran piutang (Receivables Turnover).',
         },
         caseStudy: {
-          companyOrFigure: 'Ekosistem Distribusi PT Mayora Indah & Enseval (Kalbe Farma)',
-          story: 'Mayora dan Kalbe tidak menjual biskuit dan obat langsung ke warung kelontong jutaan pintu. Mereka mengandalkan jaringan armada distributor resmi dengan ribuan truk kanvas yang memiliki jadwal kunjungan (Call Plan) rutin mingguan ke ratusan ribu outlet tradisional di seluruh pelosok Indonesia.',
-          takeaway: 'Penguasaan jalur distribusi teritorial adalah parit pertahanan fisik terkuat yang melindungi produk dari serbuan kompetitor baru.'
+          companyOrFigure: 'Ilustrasi: Jaringan Distributor untuk Menjangkau Banyak Warung',
+          story: 'Produsen barang konsumsi sering tidak menjual langsung ke setiap warung. Mereka memakai jaringan distributor yang membawa barang dengan armada dan mengunjungi toko pada jadwal rutin (call plan). Contoh ini bersifat umum dan tidak menyebut perusahaan atau angka tertentu; jumlah armada dan gerai berbeda untuk tiap perusahaan.',
+          takeaway: 'Menguasai jalur distribusi di suatu wilayah dapat menjadi keunggulan yang sulit ditiru pendatang baru, tetapi butuh modal kerja dan pengelolaan yang baik.'
         },
         actionableSteps: [
           'Petakan struktur harga bertingkat (Price Structure Template): HPP Pabrik -> Harga Beli Distributor -> Harga Jual ke Grosir -> Harga Eceran Tertinggi (HET).',
@@ -532,9 +532,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Biaya penyimpanan stok gudang (Inventory Holding Cost) mencapai 20-30% dari nilai barang per tahun (biaya sewa gudang, asuransi, risiko barang rusak/kedaluwarsa, dan bunga modal kerja).',
         },
         caseStudy: {
-          companyOrFigure: 'Prinsip Cross-Docking Wal-Mart',
-          story: 'Sam Walton merevolusi rantai pasok dengan sistem Cross-Docking: truk barang dari pabrik tiba di gudang distribusi, barang langsung dipindahkan ke truk pengantar toko ritel dalam waktu kurang dari 24 jam tanpa pernah mengendap di rak gudang. Menghilangkan biaya sewa gudang dan membebaskan miliaran dolar modal kerja.',
-          takeaway: 'Kecepatan perputaran inventaris (Inventory Turnover) adalah kunci melipatgandakan return on capital tanpa menambah modal kas.'
+          companyOrFigure: 'Cross-Docking di Rantai Pasok Ritel Besar (misalnya Walmart)',
+          story: 'Cross-docking adalah cara menyalurkan barang: barang dari pemasok tiba di pusat distribusi dan segera dipindahkan ke truk menuju toko dengan penyimpanan sesingkat mungkin. Banyak studi kasus rantai pasok menyebut Walmart sebagai pemakai awal teknik ini. Manfaatnya: biaya gudang dan modal kerja yang tertahan dalam persediaan berkurang. Angka waktu dan penghematan berbeda tiap perusahaan dan tidak disebut di sini.',
+          takeaway: 'Semakin cepat barang berputar, semakin sedikit modal yang tertahan di persediaan; ini perlu sistem informasi dan koordinasi pemasok yang baik.'
         },
         actionableSteps: [
           'Terapkan batasan MOQ (Minimum Order Quantity) yang menutupi biaya solar truk dan upah driver logistik per rute pengiriman.',
@@ -1237,9 +1237,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Warren Buffett tidak pernah membagikan dividen tunai di Berkshire Hathaway selama lebih dari 55 tahun; ia menahan 100% laba untuk dialokasikan kembali ke investasi yang menghasilkan imbal hasil di atas rata-rata pasar.',
         },
         caseStudy: {
-          companyOrFigure: 'Berkshire Hathaway Tanpa Pembagian Dividen Tunai',
-          story: 'Sejak 1965, Warren Buffett menolak desakan membagikan laba tunai ke pemegang saham. Laba ditahan digunakan memborong GEICO, BNSF Railway, dan saham Apple. Hasilnya, nilai per lembar saham Berkshire melesat dari $19 menjadi lebih dari $600.000 per lembar tanpa tergerus pemotongan pajak dividen tahunan.',
-          takeaway: 'Gunakan badan usaha korporasi sebagai wadah penimbun dan pengganda modal (compounding vehicle) paling efisien di dunia.'
+          companyOrFigure: 'Berkshire Hathaway dan Kebijakan Laba Ditahan',
+          story: 'Sejak Warren Buffett mengendalikan Berkshire Hathaway pada 1965, perusahaan itu hanya pernah membayar satu dividen tunai, sebesar US$0,10 per saham pada 1967 (sumber: Motley Fool). Laba selebihnya ditahan dan diinvestasikan kembali, antara lain pada perusahaan seperti GEICO dan BNSF. Harga satu saham kelas A kini berada di kisaran ratusan ribu dolar AS. Ini kisah satu perusahaan tertentu dan bukan jaminan hasil bagi perusahaan lain.',
+          takeaway: 'Laba yang ditahan dan diinvestasikan kembali dapat menumbuhkan nilai jangka panjang, tetapi hasil masa lalu tidak menjamin hasil masa depan. Ini bukan saran investasi; soal dividen dan pajak perusahaanmu, tanyakan ke konsultan pajak.'
         },
         actionableSteps: [
           'Tetapkan Dividend Payout Ratio yang disiplin: batasi penarikan dividen pribadi secukupnya untuk kebutuhan hidup.',
@@ -1336,9 +1336,9 @@ export const CORPORATE_STRATEGY_WEALTH_CURRICULUM: MindmapData = {
           insight: 'Pemisahan aset properti/HKI di anak perusahaan khusus (Property/IP HoldCo) dan operasional di anak perusahaan terpisah (OpCo) melindungi aset tanah pabrik agar tidak bisa disita kreditor jika operasional OpCo mengalami insolvensi dagang.',
         },
         caseStudy: {
-          companyOrFigure: 'Restrukturisasi Google Menjadi Alphabet Inc (2015)',
-          story: 'Google membentuk induk usaha Alphabet Inc. Bisnis inti pencarian dan iklan YouTube yang sangat menguntungkan diisolasi di PT Google, sementara proyek berisiko tinggi (mobil otonom Waymo, riset bioteknologi Calico) dijadikan anak perusahaan terpisah di bawah Alphabet. Kerugian di Waymo tidak menyeret neraca keuangan mesin pencari Google.',
-          takeaway: 'Jangan campurkan bisnis mesin kas tunai yang aman dengan eksperimen proyek berisiko tinggi di dalam satu entitas PT yang sama.'
+          companyOrFigure: 'Restrukturisasi Google Menjadi Alphabet (2015)',
+          story: 'Pada 2015 Google mengumumkan pembentukan Alphabet sebagai induk usaha. Bisnis inti seperti pencarian dan iklan tetap di Google, sedangkan proyek eksperimental seperti Calico dan kemudian Waymo (menjadi perusahaan terpisah sekitar 2016) ditempatkan sebagai unit atau anak usaha terpisah. Restrukturisasi ini disempurnakan pada 2017 (sumber: TechCrunch dan Engadget). Catatan: laporan keuangan Alphabet tetap konsolidasi, jadi hasil semua unit tercermin pada tingkat induk.',
+          takeaway: 'Memisahkan kegiatan berisiko tinggi dalam entitas terpisah dapat membatasi tanggung jawab hukum tertentu, tetapi tidak menghilangkan dampaknya pada laporan keuangan gabungan. Konsultasikan struktur badan usaha dengan penasihat hukum dan pajak.'
         },
         actionableSteps: [
           'Dirikan PT Holding (Perusahaan Induk) yang menguasai 99% saham di setiap anak perusahaan operasional (Operating Companies).',

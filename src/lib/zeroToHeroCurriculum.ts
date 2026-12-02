@@ -33,9 +33,9 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'Identity Shift: Langkah tersulit menjadi pengusaha bukanlah menghafal istilah akuntansi, melainkan melepaskan ketergantungan psikologis pada ilusi rasa aman slip gaji bulanan.',
         },
         caseStudy: {
-          companyOrFigure: 'Transformasi Pekerja Pabrik Menjadi Pemilik Merek (Indomie & FMCG Lokal)',
-          story: 'Banyak pengusaha sukses Indonesia mengawali karier sebagai staf sales atau teknisi mesin. Mereka tidak langsung resign sembrono; di malam hari setelah jam kerja, mereka mempelajari formula bahan, rantai distribusi, dan margin keuntungan produk tempat mereka bekerja. Begitu memahami celah inefisiensi pasar, mereka merilis merek sendiri dengan sistem maklon pabrik.',
-          takeaway: 'Jangan hanya bekerja untuk menghasilkan uang di tempat kerja Anda; bekerjalah untuk menyerap cara kerja sistem bisnisnya.'
+          companyOrFigure: 'Ilustrasi: Belajar dari Tempat Kerja Sebelum Merintis Merek Sendiri',
+          story: 'Sebagian pengusaha mengawali karier sebagai staf penjualan atau teknisi. Mereka tetap bekerja, sambil mempelajari bahan baku, jalur distribusi, dan margin produk di tempat kerja mereka, lalu kelak merilis merek sendiri, misalnya dengan bekerja sama pabrik maklon. Pola ini sering diceritakan; contoh ini tidak merujuk pada satu orang atau perusahaan tertentu. Periksa dulu kontrak kerja, kerahasiaan, dan larangan bersaing sebelum memakai pengetahuan dari tempat kerja.',
+          takeaway: 'Selain mendapat gaji, belajarlah cara kerja bisnis tempatmu bekerja, dengan tetap menghormati kontrak dan kerahasiaan perusahaan.'
         },
         actionableSteps: [
           'Audit alokasi waktu mingguan: sisihkan minimal 10 jam per minggu di luar jam kerja murni untuk merancang ide dan validasi bisnis Anda.',
@@ -131,9 +131,9 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'The Mom Test Rule: Jangan pernah bertanya "Apakah Anda suka ide bisnis saya?" karena orang akan berbohong demi bersikap sopan. Tanyakan: "Berapa banyak uang dan waktu yang sudah Anda habiskan bulan lalu untuk mengatasi masalah ini?".',
         },
         caseStudy: {
-          companyOrFigure: 'Awal Mula Dropbox (Demo Video Tanpa Menulis Kode Rumit)',
-          story: 'Drew Houston tidak membangun infrastruktur cloud server jutaan dolar terlebih dahulu untuk Dropbox. Ia hanya membuat video animasi sederhana berdurasi 3 menit yang memperlihatkan bagaimana file otomatis tersinkronisasi antar-komputer. Video itu viral dan menghasilkan 75.000 email pendaftar daftar tunggu dalam satu malam. Permintaan pasar tervalidasi 100% sebelum ia menghabiskan modal besar.',
-          takeaway: 'Validasi permintaan pasar terlebih dahulu dengan bukti komitmen nyata, baru bangun produknya kemudian.'
+          companyOrFigure: 'Awal Mula Dropbox: Video Demo Sebelum Produk Jadi',
+          story: 'Drew Houston membuat video demo sekitar tiga menit berisi tampilan layar yang menunjukkan cara kerja Dropbox, sebelum produknya siap luas. Video itu mendapat sambutan komunitas Digg; menurut Houston, daftar tunggu beta naik dari 5.000 menjadi 75.000 orang dalam semalam (sumber: TechCrunch, 2011). Kisah satu perusahaan ini tidak menjamin hasil serupa bagi usaha lain.',
+          takeaway: 'Uji minat pasar dengan bukti nyata, seperti pendaftar atau pesanan, sebelum menanam modal besar pada produk.'
         },
         actionableSteps: [
           'Wawancarai 10 calon pelanggan potensial: fokus tanyakan masalah terbesar mereka dalam pekerjaan atau kehidupan sehari-hari.',
@@ -230,9 +230,9 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'Skin in the Game: Pujian calon pembeli bernilai nol rupiah. Namun saat mereka menyerahkan lembaran uang tunai atau mentransfer DP, mereka memiliki komitmen nyata yang menjadi modal operasional gratis bagi bisnis Anda.',
         },
         caseStudy: {
-          companyOrFigure: 'Michael Dell Memulai Komputer Dell dari Kamar Asrama (1984)',
-          story: 'Michael Dell tidak memiliki pabrik rakitan komputer saat mahasiswa. Ia memasang iklan penawaran komputer rakitan custom di majalah lokal. Pembeli membayar lunas di depan. Dengan uang kas pembeli tersebut, Dell baru membeli suku cadang ke toko grosir, merakitnya di kamar asrama pada malam hari, dan mengirimkannya. Dell bertumbuh menjadi raksasa bernilai puluhan miliar dolar tanpa modal ventura awal.',
-          takeaway: 'Jual sebelum memproduksi; gunakan kas pembayaran pelanggan sebagai bahan bakar modal kerja Anda.'
+          companyOrFigure: 'Michael Dell Memulai Usaha Saat Masih Kuliah (1984)',
+          story: 'Menurut situs resmi Dell, Michael Dell mendirikan usahanya yang kemudian dikenal sebagai Dell pada 1984 dengan modal sekitar US$1.000, ketika masih mahasiswa tahun pertama di University of Texas di Austin, dan beralih penuh ke usahanya setelah tahun pertama kuliah. Perusahaan itu kemudian tumbuh besar. Rincian cara kerja di tahun-tahun awal tidak dibahas di sini.',
+          takeaway: 'Mulai kecil, dekat dengan pelanggan, dan jaga arus kas; modal awal yang kecil bukan halangan untuk memulai.'
         },
         actionableSteps: [
           'Buat penawaran Preselling dengan insentif eksklusif: diskon harga perdana + bonus personal bagi 10 orang pembeli pertama.',
@@ -623,9 +623,9 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'ROIC Optimization: Dengan tidak mengunci modal miliaran rupiah ke dalam mesin depresiasi dan tanah pabrik, Return on Invested Capital (ROIC) bisnis Anda melesat tinggi karena seluruh kas difokuskan pada pemasaran dan penjualan.',
         },
         caseStudy: {
-          companyOrFigure: 'Ledakan Industri Skincare dan Minuman Kolagen Lokal Indonesia',
-          story: 'Merek-merek kecantikan lokal bernilai ratusan miliar rupiah (seperti Scarlett Whitening, Somethinc, atau Erha) mayoritas tidak membangun pabrik kimia sendiri di awal berdirinya. Mereka bermitra dengan pabrik maklon kosmetik terakreditasi (seperti PT Cedefindo, PT Paragon, atau PT Cosmax). Pabrik maklon mengurus formula, uji stabilitas, dan perizinan BPOM, sementara sang pendiri fokus membangun komunitas pelanggan dan strategi pemasaran digital.',
-          takeaway: 'Kekayaan di era modern berada pada kepemilikan merek, distribusi, dan loyalitas pelanggan, bukan pada kepemilikan mesin pabrik fisik.'
+          companyOrFigure: 'Ilustrasi: Merek Kosmetik Lokal dan Pabrik Maklon',
+          story: 'Banyak merek kecantikan lokal memulai dengan bekerja sama dengan pabrik maklon (produsen kontrak) yang berizin, tanpa membangun pabrik sendiri. Pabrik maklon dapat membantu formula dan uji produk, sementara pemilik merek fokus pada pelanggan dan pemasaran. Tanggung jawab izin dan notifikasi produk kepada BPOM bergantung pada perjanjian dan peraturan yang berlaku; periksa ke BPOM dan penasihat hukum. Contoh ini umum dan tidak menyebut merek atau pabrik tertentu.',
+          takeaway: 'Merek, distribusi, dan kepercayaan pelanggan bisa menjadi aset penting, tetapi tanggung jawab keamanan dan perizinan produk tetap harus kamu pahami dan tuangkan dalam perjanjian.'
         },
         actionableSteps: [
           'Cari direktori pabrik maklon resmi terakreditasi BPOM dan Halal di asosiasi industri terkait (misal: Perkosmi untuk kosmetik atau Gapmmi untuk makanan/minuman).',
@@ -820,9 +820,9 @@ export const ZERO_TO_HERO_OWNER_CURRICULUM: MindmapData = {
           insight: 'HPP Multiplier Rule: Agar sebuah produk FMCG dapat masuk ke jaringan distribusi nasional, Harga Pokok Produksi (HPP) fisik barang maksimal hanya boleh 30-35% dari Harga Jual Konsumen (HET) di rak toko.',
         },
         caseStudy: {
-          companyOrFigure: 'Strategi Distribusi Akar Rumput Minuman RTD Lokal (Teh Botol Sosro & Le Minerale)',
-          story: 'Sebelum mendominasi supermarket modern, Sosro menguasai warung-warung makan tenda pinggir jalan dan terminal bus dengan menitipkan krat botol kaca secara konsinyasi cepat. Mayora dengan Le Minerale mendobrak dominasi Danone Aqua bukan dengan perang iklan semata, melainkan dengan memberikan margin keuntungan eceran yang 15% lebih tebal kepada para pemilik warung kelontong tradisional, membuat pedagang warung secara sukarela merekomendasikan produk mereka ke pembeli.',
-          takeaway: 'Rantai distribusi dimenangkan oleh produk yang memberikan keuntungan paling pasti dan perputaran kas tercepat bagi para pedagang perantara.'
+          companyOrFigure: 'Ilustrasi: Distribusi Akar Rumput untuk Minuman Kemasan',
+          story: 'Merek minuman kemasan sering membangun posisi lewat warung dan pedagang kecil dengan menawarkan margin eceran yang menarik dan perputaran barang yang cepat, bukan hanya lewat iklan. Besaran margin yang sebenarnya tidak dipublikasikan dan berbeda tiap merek, jadi contoh ini tidak menyebut angka atau merek tertentu.',
+          takeaway: 'Rantai distribusi cenderung dimenangkan oleh produk yang memberi pedagang perantara keuntungan yang jelas dan perputaran kas yang cepat.'
         },
         actionableSteps: [
           'Hitung Margin Stacking sebelum menetapkan harga: HPP (35%) $\rightarrow$ Harga ke Distributor (+15%) $\rightarrow$ Harga ke Agen (+15%) $\rightarrow$ Harga ke Retailer Toko (+25%) $\rightarrow$ Harga Konsumen (HET 100%).',
