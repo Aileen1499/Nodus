@@ -30,6 +30,7 @@ import { DECISION_CURRICULUM } from './curricula/decisionMaking';
 import { SPREADSHEET_CURRICULUM } from './curricula/spreadsheetLiteracy';
 import { PROJECT_CURRICULUM } from './curricula/projectManagement';
 import { PROCESS_QUALITY_CURRICULUM } from './curricula/processQuality';
+import { AI_LITERACY_CURRICULUM } from './curricula/aiLiteracy';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -969,6 +970,11 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'bottleneck': PROCESS_QUALITY_CURRICULUM,
   'proses bisnis': PROCESS_QUALITY_CURRICULUM,
   'pemborosan': PROCESS_QUALITY_CURRICULUM,
+  'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
+  'literasi ai': AI_LITERACY_CURRICULUM,
+  'asisten ai': AI_LITERACY_CURRICULUM,
+  'kecerdasan buatan': AI_LITERACY_CURRICULUM,
+  'halusinasi ai': AI_LITERACY_CURRICULUM,
   'manajemen proyek sederhana: dari ide sampai selesai tepat waktu': PROJECT_CURRICULUM,
   'manajemen proyek': PROJECT_CURRICULUM,
   'proyek': PROJECT_CURRICULUM,

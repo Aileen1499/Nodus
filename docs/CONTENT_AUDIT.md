@@ -199,3 +199,11 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: Gawande, The Checklist Manifesto (2009); Goldratt, The Goal (1984, Theory of Constraints); tujuh pemborosan Lean dikaitkan dengan Taiichi Ohno (Toyota); PDCA dikaitkan dengan Shewhart dan Deming.
 - Tumpang tindih sebagian dengan jalur Operasi & Stok, Manajemen Proyek, Akuntansi Manajemen, dan Kepemimpinan.
 - Belum ditinjau pakar.
+
+## Jalur "Literasi AI untuk Pemilik Usaha" (ai-1 … ai-8)
+
+- Sengaja tidak menyebut produk, versi, atau harga layanan AI tertentu (cepat berubah); kemampuan dan kebijakan data berbeda per layanan dan teks meminta pembaca memeriksa layanan yang dipakai. Semua angka adalah ilustrasi hitung. Bukan nasihat hukum; pelindungan data pribadi dan hak cipta disebut umum dengan rujukan ke peraturan yang berlaku dan penasihat hukum, tanpa pasal.
+- Hitungan diperiksa: 15% x 2.400.000 = 360.000, harga akhir 2.040.000, selisih dari jawaban salah 2.100.000 = 60.000 (x100 = 6.000.000); 10 balasan x (6 - 2) menit = 40 menit per hari x 20 hari = 800 menit = 13,3 jam; 13,3 jam x 50.000 = sekitar 666.700, dikurangi langganan 300.000 = sekitar 366.700.
+- Perlu diverifikasi bila dikuatkan: istilah halusinasi untuk keluaran keliru model bahasa; keberadaan dan nama peraturan pelindungan data pribadi di Indonesia (disebut tanpa nomor); status hukum hak cipta keluaran AI (disebut sebagai bahan perdebatan yang berbeda antarnegara); aturan platform tentang ulasan palsu.
+- Tumpang tindih sebagian dengan jalur Literasi Spreadsheet, Analisis Data, dan Komunikasi Bisnis.
+- Belum ditinjau pakar.
