@@ -6,7 +6,7 @@ import { allMaps } from '../../lib/nodeIndex';
 import { TOOLS } from '../tools/ToolkitView';
 import { useUser } from '../../context/UserContext';
 import { useAuth } from '../../context/AuthContext';
-import { BILLING_LIVE, OTHER_PLANS, OtherPlanId, SUPPORT_EMAIL, PRICING, idr, yearlyPerMonth, yearlySavingPercent, yearlyAsMonthly, yearlySavingAmount, yearlyPerDay, PaywallReason, FREE_TOOL_IDS, FREE_PREVIEW_LESSONS } from '../../lib/plans';
+import { BILLING_LIVE, OTHER_PLANS, OtherPlanId, SUPPORT_EMAIL, PRICING, idr, yearlyPerMonth, yearlySavingPercent, yearlyAsMonthly, yearlySavingAmount, yearlyPerDay, PaywallReason, FREE_TOOL_IDS, FREE_PREVIEW_LESSONS, isCuratedPath } from '../../lib/plans';
 import { PlanId, startCheckout, restorePurchases } from '../../lib/billing';
 import { useModal } from '../../lib/useModal';
 
@@ -100,7 +100,7 @@ export const PlansView: React.FC<PlansViewProps> = ({ onClose, reason = 'manual'
   };
   const head = HEADLINE[reason];
   const stats = React.useMemo(() => {
-    const maps = allMaps().filter((m) => m.nodes.length > 0);
+    const maps = allMaps().filter((m) => m.nodes.length > 0 && isCuratedPath(m));
     return { paths: maps.length, lessons: maps.reduce((n, m) => n + m.nodes.length, 0), tools: TOOLS.length };
   }, []);
   const leaveInterest = () => {

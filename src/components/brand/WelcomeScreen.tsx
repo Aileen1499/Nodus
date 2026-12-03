@@ -6,6 +6,7 @@ import { LogoMark, NodeConstellation } from './Logo';
 import { allMaps } from '../../lib/nodeIndex';
 import { TOOLS } from '../tools/ToolkitView';
 import { getPathOrder } from '../../lib/pathLogic';
+import { isCuratedPath } from '../../lib/plans';
 import type { MindmapData } from '../../types';
 
 interface WelcomeScreenProps {
@@ -39,7 +40,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onStart: onFinish,
     setLeaving(true);
     window.setTimeout(() => onFinish(mapId), 300);
   };
-  const maps = useMemo(() => allMaps(), []);
+  const maps = useMemo(() => allMaps().filter(isCuratedPath), []);
   const lessonCount = maps.reduce((n, m) => n + m.nodes.length, 0);
 
   return (

@@ -55,3 +55,17 @@ Menunggu server / aplikasi native:
 ## Daftar tunggu (Firebase)
 - [ ] Salin `firestore.rules` ke Firebase Console > Firestore > Rules, lalu Publish. Tanpa ini, penulisan daftar tunggu ditolak dan aplikasi diam-diam menyimpan lokal saja.
 - Peminat terkumpul di koleksi `waitlist` (field: plans, email, uid, updatedAt). Baca lewat Firebase Console; klien tidak bisa membacanya.
+
+## Urutan prioritas "agar laku" (disusun Desember 2026)
+
+Konten (41 jalur terkurasi, 376 pelajaran, 8 alat) sudah melampaui yang dibutuhkan untuk peluncuran awal. Yang menentukan laku atau tidak sekarang adalah hal di bawah, berurutan:
+
+1. **Uji dengan 5 sampai 10 orang nyata** (pemilik usaha kecil, mahasiswa). Minta mereka mencoba satu jalur sambil kamu menonton tanpa membantu. Catat di mana mereka bingung atau berhenti. Ini lebih berharga daripada menambah jalur.
+2. **Cek visual di ponsel nyata** (terang dan gelap, kolom pencarian peta, kartu berbagi, papan ketik terbuka).
+3. **Hubungkan pembayaran** (bagian 1 di atas). Tanpa ini tidak ada pendapatan. Mulai dari penyedia yang mendukung pembayaran lokal; pilih setelah membandingkan biaya dan syarat.
+4. **Tinjauan hukum teks Kebijakan Privasi dan Ketentuan** oleh konsultan (bagian 5). Wajib sebelum menarik uang dan sebelum toko aplikasi.
+5. **Aktifkan login Google** supaya progres aman di banyak perangkat (pengguna yang kehilangan progres cenderung berhenti).
+6. **Domain sendiri** dan pembungkus toko aplikasi, setelah nomor 1 sampai 4.
+7. **Pertumbuhan**: bagikan kartu "Wawasan Hari Ini" dan sertifikat di media sosial; kumpulkan daftar tunggu; coba harga lewat uji A/B setelah ada pengguna.
+
+Catatan kejujuran klaim: angka "jalur" di sambutan dan halaman Paket hanya menghitung jalur terkurasi (id `curriculum-*`); 8 peta topik kecil lama tidak dihitung.

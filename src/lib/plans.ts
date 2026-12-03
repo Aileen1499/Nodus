@@ -52,7 +52,8 @@ export const FREE_PREVIEW_LESSONS = 2;
 /** Alat yang gratis; sisanya Pro. */
 export const FREE_TOOL_IDS: readonly ToolId[] = ['margin', 'breakeven', 'pricing'];
 
-const isCuratedPath = (map: MindmapData): boolean => map.id.startsWith('curriculum-');
+/** Jalur terkurasi (kurikulum penuh). Peta topik kecil lama tidak dihitung sebagai jalur belajar. */
+export const isCuratedPath = (map: MindmapData): boolean => map.id.startsWith('curriculum-');
 
 /** Apakah pelajaran ini terkunci karena paket (bukan karena prasyarat). */
 export const isLessonPlanLocked = (map: MindmapData, node: MindmapNode, isPro: boolean): boolean => {
