@@ -37,6 +37,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-corporate-strategy-wealth', label: 'Bisnis & Legal' },
     { id: 'curriculum-kerangka-ruang-kuliah', label: 'Kerangka Klasik Kampus' },
     { id: 'curriculum-rencana-bisnis', label: 'Rencana Bisnis' },
+    { id: 'curriculum-riset-validasi-pelanggan', label: 'Riset & Validasi' },
     { id: 'curriculum-pendanaan-usaha', label: 'Pendanaan Usaha' },
     { id: 'curriculum-kasus-bisnis-indonesia', label: 'Kasus Lokal' },
   ] },
@@ -49,6 +50,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-operasi-rapi-sop', label: 'SOP & Mutu' },
     { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
     { id: 'curriculum-penjualan-copywriting', label: 'Penjualan & Copywriting' },
+    { id: 'curriculum-konten-media-sosial', label: 'Konten & Media Sosial' },
     { id: 'curriculum-negosiasi-kesepakatan', label: 'Negosiasi Harga' },
     { id: 'curriculum-ekspor-impor', label: 'Ekspor-Impor' },
     { id: 'curriculum-produktivitas-pemilik', label: 'Produktivitas Pemilik' },
@@ -77,6 +79,7 @@ const TRACK_GROUPS = [
   { title: 'Risiko dan karier', tracks: [
     { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
     { id: 'curriculum-keputusan-bisnis', label: 'Pengambilan Keputusan' },
+    { id: 'curriculum-berpikir-sistem', label: 'Berpikir Sistem' },
     { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },
     { id: 'curriculum-monetisasi-keahlian', label: 'Freelance & Konsultan' },
     { id: 'curriculum-karier-keuangan-konsultasi', label: 'Karier & Wawancara' },

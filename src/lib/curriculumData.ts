@@ -31,6 +31,9 @@ import { SPREADSHEET_CURRICULUM } from './curricula/spreadsheetLiteracy';
 import { PROJECT_CURRICULUM } from './curricula/projectManagement';
 import { PROCESS_QUALITY_CURRICULUM } from './curricula/processQuality';
 import { AI_LITERACY_CURRICULUM } from './curricula/aiLiteracy';
+import { MARKET_RESEARCH_CURRICULUM } from './curricula/marketResearch';
+import { CONTENT_MARKETING_CURRICULUM } from './curricula/contentMarketing';
+import { SYSTEMS_CURRICULUM } from './curricula/systemsThinking';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -970,6 +973,19 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'bottleneck': PROCESS_QUALITY_CURRICULUM,
   'proses bisnis': PROCESS_QUALITY_CURRICULUM,
   'pemborosan': PROCESS_QUALITY_CURRICULUM,
+  'riset pasar dan validasi pelanggan: uji dulu sebelum menghabiskan modal': MARKET_RESEARCH_CURRICULUM,
+  'riset pasar': MARKET_RESEARCH_CURRICULUM,
+  'validasi pelanggan': MARKET_RESEARCH_CURRICULUM,
+  'wawancara pelanggan': MARKET_RESEARCH_CURRICULUM,
+  'survei pelanggan': MARKET_RESEARCH_CURRICULUM,
+  'pemasaran konten dan media sosial: konsisten, jujur, dan terukur': CONTENT_MARKETING_CURRICULUM,
+  'pemasaran konten': CONTENT_MARKETING_CURRICULUM,
+  'media sosial': CONTENT_MARKETING_CURRICULUM,
+  'kalender konten': CONTENT_MARKETING_CURRICULUM,
+  'berpikir sistem untuk bisnis: melihat pola, umpan balik, dan efek lanjutan': SYSTEMS_CURRICULUM,
+  'berpikir sistem': SYSTEMS_CURRICULUM,
+  'titik ungkit': SYSTEMS_CURRICULUM,
+  'efek cambuk': SYSTEMS_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,

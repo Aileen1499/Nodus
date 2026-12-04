@@ -207,3 +207,21 @@ Sengaja TIDAK ditulis: batas ARA/ARB, biaya broker, nama sekuritas, sinyal beli/
 - Perlu diverifikasi bila dikuatkan: istilah halusinasi untuk keluaran keliru model bahasa; keberadaan dan nama peraturan pelindungan data pribadi di Indonesia (disebut tanpa nomor); status hukum hak cipta keluaran AI (disebut sebagai bahan perdebatan yang berbeda antarnegara); aturan platform tentang ulasan palsu.
 - Tumpang tindih sebagian dengan jalur Literasi Spreadsheet, Analisis Data, dan Komunikasi Bisnis.
 - Belum ditinjau pakar.
+
+## Tiga jalur baru (Desember 2026): Riset & Validasi, Konten & Media Sosial, Berpikir Sistem
+
+Umum: semua angka adalah ilustrasi hitung; tidak ada klaim hukum spesifik (aturan periklanan, perlindungan konsumen, pelindungan data disebut umum dengan rujukan ke peraturan yang berlaku dan penasihat hukum); materi belum ditinjau pakar.
+
+### Riset Pasar dan Validasi Pelanggan (rp-1 … rp-8)
+- Hitungan diperiksa: ketelitian sampel acak 1,96 x akar(0,25 / n): n=100 sekitar 9,8 poin, n=400 sekitar 4,9; pasar bottom-up 2.000 x Rp 150.000 x 12 = Rp 3,6 miliar, 5% = Rp 180 juta; 14/200 = 7%.
+- Perlu diverifikasi: Rob Fitzpatrick, The Mom Test (2013); Eric Ries, The Lean Startup (2011); istilah TAM/SAM/SOM (disebut umum); patokan 8 sampai 10 wawancara (dinyatakan sebagai patokan, bukan jaminan). Rumus ketelitian hanya berlaku untuk sampel acak (dinyatakan di teks).
+- Pra-pesan berbayar: teks meminta keterbukaan syarat dan pengembalian dana, dan konsultasi bila nilai besar.
+
+### Pemasaran Konten dan Media Sosial (ck-1 … ck-8)
+- Sengaja tidak menyebut platform, algoritma, atau harga iklan. Hitungan diperiksa: 3 x 4 = 12 konten; corong 10.000 x 2% = 200, x 5% = 10, CAC 500.000 / 10 = 50.000 vs laba kontribusi 40.000 (rugi 10.000); 180 menit / 12 = 15 menit.
+- Perlu diverifikasi: aturan periklanan, perlindungan konsumen, dan aturan platform soal testimoni, ulasan berinsentif, dan label kerja sama (disebut umum); klaim produk yang diatur (kesehatan, kosmetik, keuangan) diarahkan ke peraturan yang berlaku.
+
+### Berpikir Sistem untuk Bisnis (sy-1 … sy-8)
+- Hitungan diperiksa: 100 x 1,05^12 = sekitar 180; 100 ke 110 (+10%) menjadi pesanan 130 lalu 170 (+70%) pada contoh efek cambuk (ilustrasi); diskon 20% dari harga 100 (biaya 60) menjadi laba 20, volume harus 2x; kas 50 / 5 = 10 bulan; keseimbangan pelanggan 60 / 0,08 = 750 dan 60 / 0,06 = 1.000.
+- Perlu diverifikasi: Meadows (1999, Leverage Points); Sterman (1989, Beer Distribution Game); Goodhart dan Strathern (1997) untuk rumusan populer hukum Goodhart; Box (kutipan "semua model salah, sebagian berguna", sekitar 1976 dan 1987); istilah bullwhip effect (Forrester 1961 / Lee dan kolega 1997, tidak dikutip di teks).
+- Pelajaran insentif tidak membahas upah atau hubungan kerja (diarahkan ke pihak kompeten).
