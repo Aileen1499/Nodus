@@ -277,3 +277,15 @@ Umum: semua angka adalah ilustrasi hitung; komisi platform pada contoh adalah an
 ### Ritel Toko Fisik (rt-1 … rt-8)
 - Hitungan diperiksa: margin 40/100=40%, markup 40/60 sekitar 66,7%; 60.000 x 1,4 = 84.000 sehingga margin 24.000/84.000 = 28,6%; 500-485=15 (3%), 15x40.000=600.000; 50/200=25%; 60/20=3 juta per m2; 6/60=10%. Pola 80/20 diberi label ilustrasi.
 - Perjanjian sewa dan dugaan pencurian diarahkan ke advokat. Tata letak tidak mengajarkan manipulasi; kejelasan harga disebut sejalan aturan perlindungan konsumen secara umum.
+
+## Dua jalur baru (Desember 2026): Pengadaan & Pemasok, Usaha Jasa
+
+Umum: semua angka adalah ilustrasi hitung. Tidak ada pemasok, produk, harga pasar, atau tarif pajak spesifik.
+
+### Pengadaan dan Pemasok (pg-1 … pg-8)
+- Hitungan diperiksa: 10.000/0,95 sekitar 10.526; 10.400/0,99 sekitar 10.505; 14/20=70%; 2/20=10%; opsi A 12x50.000=600.000 + 50x2.000=100.000 = 700.000; opsi B 6x50.000=300.000 + 100x2.000=200.000 = 500.000.
+- Pelajaran etika menolak suap, komisi tersembunyi, dan benturan kepentingan; perjanjian besar dan gratifikasi diarahkan ke advokat.
+
+### Usaha Jasa (js-1 … js-8)
+- Hitungan diperiksa: 160x0,6=96 jam; 15.000.000/96 sekitar 156.250; 96/160=60%; uang muka 30% x 10 juta = 3 juta; selisih delegasi 200.000-80.000=120.000.
+- Testimoni palsu dan janji hasil berlebihan ditolak; kontrak bernilai besar dan hubungan kerja diarahkan ke advokat. Belum ditinjau pakar.

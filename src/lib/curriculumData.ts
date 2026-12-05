@@ -43,6 +43,8 @@ import { DIGITAL_SAFETY_CURRICULUM } from './curricula/digitalSafety';
 import { ANNUAL_PLANNING_CURRICULUM } from './curricula/annualPlanning';
 import { FOOD_BEVERAGE_CURRICULUM } from './curricula/foodBeverage';
 import { RETAIL_STORE_CURRICULUM } from './curricula/retailStore';
+import { PROCUREMENT_CURRICULUM } from './curricula/procurement';
+import { SERVICE_BUSINESS_CURRICULUM } from './curricula/serviceBusiness';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -1034,6 +1036,14 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'toko fisik': RETAIL_STORE_CURRICULUM,
   'stok opname': RETAIL_STORE_CURRICULUM,
   'markup': RETAIL_STORE_CURRICULUM,
+  'pengadaan dan pemasok: membeli dengan cerdas dan jujur': PROCUREMENT_CURRICULUM,
+  'pengadaan': PROCUREMENT_CURRICULUM,
+  'pemasok': PROCUREMENT_CURRICULUM,
+  'total biaya pembelian': PROCUREMENT_CURRICULUM,
+  'usaha jasa: harga, paket, dan kapasitas': SERVICE_BUSINESS_CURRICULUM,
+  'usaha jasa': SERVICE_BUSINESS_CURRICULUM,
+  'tarif jasa': SERVICE_BUSINESS_CURRICULUM,
+  'uang muka': SERVICE_BUSINESS_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,
