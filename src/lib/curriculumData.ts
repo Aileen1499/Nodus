@@ -39,6 +39,8 @@ import { BRAND_PACKAGING_CURRICULUM } from './curricula/brandPackaging';
 import { PARTNERSHIPS_CURRICULUM } from './curricula/partnerships';
 import { FINANCIAL_STATEMENTS_CURRICULUM } from './curricula/financialStatements';
 import { SOCIAL_ENTERPRISE_CURRICULUM } from './curricula/socialEnterprise';
+import { DIGITAL_SAFETY_CURRICULUM } from './curricula/digitalSafety';
+import { ANNUAL_PLANNING_CURRICULUM } from './curricula/annualPlanning';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -1013,6 +1015,14 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'usaha sosial': SOCIAL_ENTERPRISE_CURRICULUM,
   'kewirausahaan sosial': SOCIAL_ENTERPRISE_CURRICULUM,
   'dampak sosial': SOCIAL_ENTERPRISE_CURRICULUM,
+  'keamanan digital untuk usaha kecil': DIGITAL_SAFETY_CURRICULUM,
+  'keamanan digital': DIGITAL_SAFETY_CURRICULUM,
+  'phishing': DIGITAL_SAFETY_CURRICULUM,
+  'verifikasi dua langkah': DIGITAL_SAFETY_CURRICULUM,
+  'target dan anggaran tahunan: merencanakan, meninjau, menyesuaikan': ANNUAL_PLANNING_CURRICULUM,
+  'anggaran tahunan': ANNUAL_PLANNING_CURRICULUM,
+  'target usaha': ANNUAL_PLANNING_CURRICULUM,
+  'perencanaan skenario': ANNUAL_PLANNING_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,

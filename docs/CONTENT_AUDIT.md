@@ -253,3 +253,15 @@ Umum: semua angka adalah ilustrasi hitung. Tidak ada klaim hukum, standar, atau 
 ### Usaha Sosial dan Komunitas (ks-1 … ks-8)
 - Hitungan diperiksa: margin 40.000-30.000=10.000, 3 paket berbayar per 1 gratis; 60/200=30%; konsentrasi hibah 60/100=60%; 200 ke 150 turun 25%.
 - Bentuk badan (koperasi, yayasan, perkumpulan, perseroan) hanya disebut tanpa syarat atau prosedur; penggalangan dana diarahkan ke advokat atau pihak berwenang. Belum ditinjau pakar.
+
+## Dua jalur baru (Desember 2026): Keamanan Digital, Target & Anggaran Tahunan
+
+Umum: semua angka adalah ilustrasi hitung. Tidak ada klaim hukum, tarif, atau produk/platform spesifik.
+
+### Keamanan Digital untuk Usaha Kecil (kn-1 … kn-8)
+- Hitungan diperiksa: 10% x 20 juta = 2 juta; 4 jam x 500.000 = 2.000.000; kerugian barang 1.200.000.
+- Hanya pertahanan dan kebiasaan aman; tidak mengajarkan cara menyerang atau menipu. Tidak menyebut produk atau platform tertentu. Kewajiban perlindungan data pribadi dan pemberitahuan insiden diarahkan ke advokat.
+
+### Target dan Anggaran Tahunan (pt-1 … pt-8)
+- Hitungan diperiksa: 200 x 2 x 50.000 = 20 juta/bulan (240 juta/tahun); titik impas 8/0,4 = 20 juta; skenario 100 juta ±20%; selisih (85-100)/100 = -15%; cadangan 3 x 8 juta = 24 juta; alat 'breakeven' dan 'stress' dipakai.
+- Tumpang tindih sebagian dengan Akuntansi Manajemen dan Rencana Bisnis. Belum ditinjau pakar.
