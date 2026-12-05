@@ -26,10 +26,10 @@ export const trackInfo = (map: MindmapData): TrackInfo => {
   return { lessons: map.nodes.length, level: `${ORDER[present[0]]}–${ORDER[present[present.length - 1]]}` };
 };
 
-/** Cocokkan kata pencarian dengan nama jalur dan judul lengkapnya (tanpa memedulikan huruf besar). */
-export const matchesTrack = (query: string, label: string, topic: string): boolean => {
+/** Cocokkan kata pencarian dengan nama jalur, judul lengkapnya, dan judul pelajaran di dalamnya (tanpa memedulikan huruf besar). */
+export const matchesTrack = (query: string, label: string, topic: string, lessonTitles = ''): boolean => {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (words.length === 0) return true;
-  const hay = `${label} ${plain(topic)}`.toLowerCase();
+  const hay = `${label} ${plain(topic)} ${lessonTitles}`.toLowerCase();
   return words.every((w) => hay.includes(w));
 };

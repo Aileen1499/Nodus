@@ -150,6 +150,7 @@ export const MindmapCanvas: React.FC<MindmapCanvasProps> = ({ data, activeNode, 
   const [showPresets, setShowPresets] = useState(false);
   const [trackQuery, setTrackQuery] = useState('');
   const trackMaps = useMemo(() => new Map(allMaps().map((m) => [m.id, m])), []);
+  const trackLessonTitles = useMemo(() => new Map(allMaps().map((m) => [m.id, m.nodes.map((n) => n.label).join(' ')])), []);
   const [selectedId, setSelectedId] = useState<string | null>(null);
 
   const [transform, setTransform] = useState({ x: 0, y: 0, scale: 1 });
@@ -376,7 +377,7 @@ export const MindmapCanvas: React.FC<MindmapCanvasProps> = ({ data, activeNode, 
               <div className="mt-2 max-h-[52vh] space-y-3 overflow-y-auto">
                 {(() => {
                   const groups = TRACK_GROUPS
-                    .map((g) => ({ ...g, tracks: g.tracks.filter((t) => matchesTrack(trackQuery, t.label, trackMaps.get(t.id)?.topic ?? '')) }))
+                    .map((g) => ({ ...g, tracks: g.tracks.filter((t) => matchesTrack(trackQuery, t.label, trackMaps.get(t.id)?.topic ?? '', trackLessonTitles.get(t.id) ?? '')) }))
                     .filter((g) => g.tracks.length > 0);
                   if (groups.length === 0) return <p className="px-2 py-4 text-center text-sm text-slate-500 dark:text-slate-400">Tidak ada jalur yang cocok. Coba kata lain, atau tutup daftar ini dan ketik topikmu di kolom pencarian utama.</p>;
                   return groups.map((g) => (
