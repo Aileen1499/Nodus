@@ -241,3 +241,15 @@ Umum: semua angka adalah ilustrasi hitung; tidak ada klaim hukum spesifik. Penag
 ### Kemitraan Distribusi (kd-1 … kd-8)
 - Hitungan diperiksa: 100.000 x 0,75 = 75.000; x 0,9 = 67.500; margin 27.500 (40,7%); konsinyasi 100 - 70 = 30; komisi 5% x 20.000.000 = 1.000.000; 6/10 = 60%.
 - Aturan harga jual minimum dan perjanjian mengikat diarahkan ke advokat; tidak ada klaim hukum spesifik. Belum ditinjau pakar.
+
+## Dua jalur baru (Desember 2026): Baca Laporan Keuangan, Usaha Sosial & Komunitas
+
+Umum: semua angka adalah ilustrasi hitung. Tidak ada klaim hukum, standar, atau tarif spesifik.
+
+### Membaca Laporan Keuangan Sederhana (lk-1 … lk-8)
+- Hitungan diperiksa: 50-30=20 (40%); 20-12=8 (16%); aset 100 = 40 + 60; kas operasi 8-5-2=1; rasio lancar 60/40=1,5; utang/ekuitas 40/60 sekitar 0,67.
+- Sengaja tidak menyebut standar akuntansi atau nilai rasio "sehat" universal; ditegaskan bukan penilaian saham atau nasihat investasi. Pelajaran terakhir menolak memoles angka.
+
+### Usaha Sosial dan Komunitas (ks-1 … ks-8)
+- Hitungan diperiksa: margin 40.000-30.000=10.000, 3 paket berbayar per 1 gratis; 60/200=30%; konsentrasi hibah 60/100=60%; 200 ke 150 turun 25%.
+- Bentuk badan (koperasi, yayasan, perkumpulan, perseroan) hanya disebut tanpa syarat atau prosedur; penggalangan dana diarahkan ke advokat atau pihak berwenang. Belum ditinjau pakar.
