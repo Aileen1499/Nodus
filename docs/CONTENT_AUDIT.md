@@ -265,3 +265,15 @@ Umum: semua angka adalah ilustrasi hitung. Tidak ada klaim hukum, tarif, atau pr
 ### Target dan Anggaran Tahunan (pt-1 … pt-8)
 - Hitungan diperiksa: 200 x 2 x 50.000 = 20 juta/bulan (240 juta/tahun); titik impas 8/0,4 = 20 juta; skenario 100 juta ±20%; selisih (85-100)/100 = -15%; cadangan 3 x 8 juta = 24 juta; alat 'breakeven' dan 'stress' dipakai.
 - Tumpang tindih sebagian dengan Akuntansi Manajemen dan Rencana Bisnis. Belum ditinjau pakar.
+
+## Dua jalur baru (Desember 2026): Usaha Kuliner, Ritel Toko Fisik
+
+Umum: semua angka adalah ilustrasi hitung; komisi platform pada contoh adalah angka rekaan, bukan tarif nyata. Tidak ada harga pasar, tarif, atau klaim platform spesifik.
+
+### Usaha Kuliner (fb-1 … fb-8)
+- Hitungan diperiksa: 12.000+1.500=13.500; 13.500/0,35 sekitar 38.571; 100x5.000=500.000 vs 40x20.000=800.000; susut 8% x 5 juta = 400.000, 4% = 200.000; 30x4=120, 160-120=40; 40.000x0,8=32.000, laba 18.000 vs 26.000.
+- Izin usaha pangan, label, halal, dan standar kebersihan sengaja tidak dirinci; hanya diarahkan ke dinas atau instansi berwenang. Klaim kesehatan tanpa bukti ditolak. Bukan nasihat kesehatan. Belum ditinjau pakar.
+
+### Ritel Toko Fisik (rt-1 … rt-8)
+- Hitungan diperiksa: margin 40/100=40%, markup 40/60 sekitar 66,7%; 60.000 x 1,4 = 84.000 sehingga margin 24.000/84.000 = 28,6%; 500-485=15 (3%), 15x40.000=600.000; 50/200=25%; 60/20=3 juta per m2; 6/60=10%. Pola 80/20 diberi label ilustrasi.
+- Perjanjian sewa dan dugaan pencurian diarahkan ke advokat. Tata letak tidak mengajarkan manipulasi; kejelasan harga disebut sejalan aturan perlindungan konsumen secara umum.

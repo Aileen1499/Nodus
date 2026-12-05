@@ -41,6 +41,8 @@ import { FINANCIAL_STATEMENTS_CURRICULUM } from './curricula/financialStatements
 import { SOCIAL_ENTERPRISE_CURRICULUM } from './curricula/socialEnterprise';
 import { DIGITAL_SAFETY_CURRICULUM } from './curricula/digitalSafety';
 import { ANNUAL_PLANNING_CURRICULUM } from './curricula/annualPlanning';
+import { FOOD_BEVERAGE_CURRICULUM } from './curricula/foodBeverage';
+import { RETAIL_STORE_CURRICULUM } from './curricula/retailStore';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -1023,6 +1025,15 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'anggaran tahunan': ANNUAL_PLANNING_CURRICULUM,
   'target usaha': ANNUAL_PLANNING_CURRICULUM,
   'perencanaan skenario': ANNUAL_PLANNING_CURRICULUM,
+  'usaha kuliner: menu, biaya, dan dapur yang sehat': FOOD_BEVERAGE_CURRICULUM,
+  'usaha kuliner': FOOD_BEVERAGE_CURRICULUM,
+  'food cost': FOOD_BEVERAGE_CURRICULUM,
+  'menu engineering': FOOD_BEVERAGE_CURRICULUM,
+  'ritel toko fisik: barang, tata letak, dan kasir yang rapi': RETAIL_STORE_CURRICULUM,
+  'ritel': RETAIL_STORE_CURRICULUM,
+  'toko fisik': RETAIL_STORE_CURRICULUM,
+  'stok opname': RETAIL_STORE_CURRICULUM,
+  'markup': RETAIL_STORE_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,
