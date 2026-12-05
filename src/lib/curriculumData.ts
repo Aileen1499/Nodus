@@ -34,6 +34,9 @@ import { AI_LITERACY_CURRICULUM } from './curricula/aiLiteracy';
 import { MARKET_RESEARCH_CURRICULUM } from './curricula/marketResearch';
 import { CONTENT_MARKETING_CURRICULUM } from './curricula/contentMarketing';
 import { SYSTEMS_CURRICULUM } from './curricula/systemsThinking';
+import { CASH_COLLECTIONS_CURRICULUM } from './curricula/cashCollections';
+import { BRAND_PACKAGING_CURRICULUM } from './curricula/brandPackaging';
+import { PARTNERSHIPS_CURRICULUM } from './curricula/partnerships';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -986,6 +989,20 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'berpikir sistem': SYSTEMS_CURRICULUM,
   'titik ungkit': SYSTEMS_CURRICULUM,
   'efek cambuk': SYSTEMS_CURRICULUM,
+  'kas, piutang, dan penagihan: menjaga uang tetap mengalir': CASH_COLLECTIONS_CURRICULUM,
+  'piutang': CASH_COLLECTIONS_CURRICULUM,
+  'rekonsiliasi': CASH_COLLECTIONS_CURRICULUM,
+  'kas harian': CASH_COLLECTIONS_CURRICULUM,
+  'penagihan': CASH_COLLECTIONS_CURRICULUM,
+  'merek dan kemasan: dikenal, dipercaya, dipilih ulang': BRAND_PACKAGING_CURRICULUM,
+  'merek': BRAND_PACKAGING_CURRICULUM,
+  'kemasan': BRAND_PACKAGING_CURRICULUM,
+  'positioning': BRAND_PACKAGING_CURRICULUM,
+  'kemitraan distribusi: agen, reseller, dropship': PARTNERSHIPS_CURRICULUM,
+  'reseller': PARTNERSHIPS_CURRICULUM,
+  'agen': PARTNERSHIPS_CURRICULUM,
+  'kemitraan': PARTNERSHIPS_CURRICULUM,
+  'dropship': PARTNERSHIPS_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,

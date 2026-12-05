@@ -48,6 +48,8 @@ const TRACK_GROUPS = [
     { id: 'curriculum-unit-economics-harga', label: 'Unit Economics' },
     { id: 'curriculum-operasi-stok-rantai-pasok', label: 'Operasi & Stok' },
     { id: 'curriculum-operasi-rapi-sop', label: 'SOP & Mutu' },
+    { id: 'curriculum-merek-kemasan', label: 'Merek & Kemasan' },
+    { id: 'curriculum-kemitraan-distribusi', label: 'Kemitraan Distribusi' },
     { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
     { id: 'curriculum-penjualan-copywriting', label: 'Penjualan & Copywriting' },
     { id: 'curriculum-konten-media-sosial', label: 'Konten & Media Sosial' },
@@ -59,6 +61,7 @@ const TRACK_GROUPS = [
     { id: 'curriculum-kepemimpinan-sdm', label: 'Kepemimpinan' },
   ] },
   { title: 'Keuangan dan pajak', tracks: [
+    { id: 'curriculum-kas-piutang-penagihan', label: 'Kas & Piutang' },
     { id: 'curriculum-akuntansi-pemilik-usaha', label: 'Akuntansi' },
     { id: 'curriculum-akuntansi-manajemen', label: 'Akuntansi Manajemen' },
     { id: 'curriculum-pajak-praktis', label: 'Pajak Usaha' },

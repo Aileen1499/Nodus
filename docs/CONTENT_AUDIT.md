@@ -225,3 +225,19 @@ Umum: semua angka adalah ilustrasi hitung; tidak ada klaim hukum spesifik (atura
 - Hitungan diperiksa: 100 x 1,05^12 = sekitar 180; 100 ke 110 (+10%) menjadi pesanan 130 lalu 170 (+70%) pada contoh efek cambuk (ilustrasi); diskon 20% dari harga 100 (biaya 60) menjadi laba 20, volume harus 2x; kas 50 / 5 = 10 bulan; keseimbangan pelanggan 60 / 0,08 = 750 dan 60 / 0,06 = 1.000.
 - Perlu diverifikasi: Meadows (1999, Leverage Points); Sterman (1989, Beer Distribution Game); Goodhart dan Strathern (1997) untuk rumusan populer hukum Goodhart; Box (kutipan "semua model salah, sebagian berguna", sekitar 1976 dan 1987); istilah bullwhip effect (Forrester 1961 / Lee dan kolega 1997, tidak dikutip di teks).
 - Pelajaran insentif tidak membahas upah atau hubungan kerja (diarahkan ke pihak kompeten).
+
+## Tiga jalur baru (Desember 2026): Kas & Piutang, Merek & Kemasan, Kemitraan Distribusi
+
+Umum: semua angka adalah ilustrasi hitung; tidak ada klaim hukum spesifik. Penagihan, kekayaan intelektual, klaim produk, perjanjian, dan persaingan usaha disebut umum dengan rujukan ke aturan yang berlaku dan penasihat hukum.
+
+### Kas, Piutang, dan Penagihan (kp-1 … kp-8)
+- Hitungan diperiksa: selisih 270.000 = 15.000 + 255.000; kerugian tak tertagih 4% setara 20% laba (ilustrasi); DSO 60/180 x 90 = 30 hari; 2/10 net 30 setara sekitar 37% per tahun; siklus konversi kas 20 + 30 - 25 = 25 hari; prakiraan kas mingguan.
+- Penagihan hanya membahas cara sopan dan tertulis; tidak mengajarkan intimidasi atau membuka data pribadi penunggak. Sengketa diarahkan ke penasihat hukum.
+
+### Merek dan Kemasan (mk-1 … mk-8)
+- Hitungan diperiksa: rusak 5% x 1.000 x Rp 40.000 = Rp 2.000.000; upgrade Rp 1.500 x 1.000 = Rp 1.500.000, rusak 1% = Rp 400.000, untung bersih Rp 100.000; skor rekomendasi 60 - 10 = 50.
+- Tidak menyebut pasal atau prosedur pendaftaran merek tertentu; perlindungan merek diarahkan ke advokat atau konsultan kekayaan intelektual. Pelajaran klaim menolak testimoni palsu, harga coret palsu, dan klaim kesehatan tanpa bukti.
+
+### Kemitraan Distribusi (kd-1 … kd-8)
+- Hitungan diperiksa: 100.000 x 0,75 = 75.000; x 0,9 = 67.500; margin 27.500 (40,7%); konsinyasi 100 - 70 = 30; komisi 5% x 20.000.000 = 1.000.000; 6/10 = 60%.
+- Aturan harga jual minimum dan perjanjian mengikat diarahkan ke advokat; tidak ada klaim hukum spesifik. Belum ditinjau pakar.
