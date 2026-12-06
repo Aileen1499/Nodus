@@ -301,3 +301,15 @@ Umum: semua angka adalah ilustrasi hitung. Tidak ada harga komoditas, dosis, pro
 ### Fashion dan Produk Kreatif (fk-1 … fk-8)
 - Hitungan diperiksa: 45.000+25.000+5.000=75.000, margin 50%; 40x150.000=6 juta, DP 50%=3 juta vs bahan 40x45.000=1,8 juta; 6/200=3%; 150.000x0,7=105.000, laba 30.000.
 - Penjiplakan, logo merek lain, foto orang lain, foto menyesatkan, dan harga coret palsu ditolak; perlindungan karya diarahkan ke advokat atau konsultan kekayaan intelektual. Belum ditinjau pakar.
+
+## Dua jalur baru (Desember 2026): Penginapan & Wisata Lokal, Les & Kursus
+
+Umum: semua angka adalah ilustrasi hitung; komisi dan tarif adalah angka rekaan. Tidak ada platform, tarif pajak, atau lembaga spesifik.
+
+### Penginapan dan Wisata Lokal (pn-1 … pn-8)
+- Hitungan diperiksa: 10x30=300 malam, 150/300=50%, 150x300.000=45 juta, per kamar tersedia 150.000; kontribusi 300.000-75.000=225.000, titik impas 20.000.000/225.000 sekitar 89 malam (sekitar 30%); (5x250.000+2x350.000)/7 sekitar 278.600; komisi 15%: 255.000.
+- Izin, standar keselamatan, dan pajak daerah hanya diarahkan ke dinas atau instansi; bukan pemeriksaan keselamatan. Harga coret palsu, ulasan palsu, dan pemaksaan ritual sakral ditolak.
+
+### Usaha Les dan Kursus (pd-1 … pd-8)
+- Hitungan diperiksa: 6x50.000=300.000 vs privat 150.000; 4/40=10%, rata-rata bertahan 1/0,10=10 bulan, nilai seumur murid 10x200.000=2 juta; kontribusi 300.000-100.000=200.000.
+- Pelajaran perlindungan anak menekankan pencegahan (ruang terbuka, jalur laporan) dan melibatkan pihak berwenang bila ada dugaan kekerasan; klaim "dijamin lulus", afiliasi palsu, dan penggandaan materi berhak cipta ditolak; hubungan kerja pengajar diarahkan ke advokat. Belum ditinjau pakar; pelajaran perlindungan anak sebaiknya ditinjau ahli.

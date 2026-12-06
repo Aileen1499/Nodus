@@ -47,6 +47,8 @@ import { PROCUREMENT_CURRICULUM } from './curricula/procurement';
 import { SERVICE_BUSINESS_CURRICULUM } from './curricula/serviceBusiness';
 import { AGRIBUSINESS_CURRICULUM } from './curricula/agribusiness';
 import { FASHION_CRAFT_CURRICULUM } from './curricula/fashionCraft';
+import { LODGING_TOURISM_CURRICULUM } from './curricula/lodgingTourism';
+import { TUTORING_CURRICULUM } from './curricula/tutoring';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -1054,6 +1056,15 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'fashion': FASHION_CRAFT_CURRICULUM,
   'produk kreatif': FASHION_CRAFT_CURRICULUM,
   'pre-order': FASHION_CRAFT_CURRICULUM,
+  'penginapan dan wisata lokal: tamu puas, warga ikut untung': LODGING_TOURISM_CURRICULUM,
+  'penginapan': LODGING_TOURISM_CURRICULUM,
+  'homestay': LODGING_TOURISM_CURRICULUM,
+  'okupansi': LODGING_TOURISM_CURRICULUM,
+  'wisata lokal': LODGING_TOURISM_CURRICULUM,
+  'usaha les dan kursus: hasil belajar, kepercayaan orang tua': TUTORING_CURRICULUM,
+  'usaha les': TUTORING_CURRICULUM,
+  'bimbingan belajar': TUTORING_CURRICULUM,
+  'kursus': TUTORING_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,
