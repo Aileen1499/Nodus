@@ -289,3 +289,15 @@ Umum: semua angka adalah ilustrasi hitung. Tidak ada pemasok, produk, harga pasa
 ### Usaha Jasa (js-1 … js-8)
 - Hitungan diperiksa: 160x0,6=96 jam; 15.000.000/96 sekitar 156.250; 96/160=60%; uang muka 30% x 10 juta = 3 juta; selisih delegasi 200.000-80.000=120.000.
 - Testimoni palsu dan janji hasil berlebihan ditolak; kontrak bernilai besar dan hubungan kerja diarahkan ke advokat. Belum ditinjau pakar.
+
+## Dua jalur baru (Desember 2026): Agribisnis Kecil, Fashion & Produk Kreatif
+
+Umum: semua angka adalah ilustrasi hitung. Tidak ada harga komoditas, dosis, program pemerintah, tarif pajak, atau merek/platform spesifik.
+
+### Agribisnis Kecil (ag-1 … ag-8)
+- Hitungan diperiksa: 6.000.000/1.000 = 6.000 per kg; 1.200 x 0,85 = 1.020, susut 8% = 1.104 (tambah 84 kg, 504.000 pada harga ilustrasi 6.000); biaya olahan 6.000+3.000=9.000, laba olahan 15.000-9.000=6.000 vs mentah 8.000-6.000=2.000.
+- Pestisida, pupuk, dan hama diarahkan ke label, penyuluh, dan sumber resmi tanpa dosis. Pinjaman: peringatan jerat utang tanpa menyebut lembaga. Bentuk badan kelompok tidak dirinci. Bukan nasihat pertanian.
+
+### Fashion dan Produk Kreatif (fk-1 … fk-8)
+- Hitungan diperiksa: 45.000+25.000+5.000=75.000, margin 50%; 40x150.000=6 juta, DP 50%=3 juta vs bahan 40x45.000=1,8 juta; 6/200=3%; 150.000x0,7=105.000, laba 30.000.
+- Penjiplakan, logo merek lain, foto orang lain, foto menyesatkan, dan harga coret palsu ditolak; perlindungan karya diarahkan ke advokat atau konsultan kekayaan intelektual. Belum ditinjau pakar.

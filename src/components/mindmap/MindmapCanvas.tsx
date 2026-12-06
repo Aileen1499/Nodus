@@ -54,6 +54,8 @@ const TRACK_GROUPS = [
     { id: 'curriculum-ritel-toko-fisik', label: 'Ritel Toko Fisik' },
     { id: 'curriculum-pengadaan-pemasok', label: 'Pengadaan & Pemasok' },
     { id: 'curriculum-usaha-jasa', label: 'Usaha Jasa' },
+    { id: 'curriculum-agribisnis-kecil', label: 'Agribisnis' },
+    { id: 'curriculum-fashion-produk-kreatif', label: 'Fashion & Kreatif' },
     { id: 'curriculum-kemitraan-distribusi', label: 'Kemitraan Distribusi' },
     { id: 'curriculum-usaha-sosial-komunitas', label: 'Usaha Sosial' },
     { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
