@@ -41,6 +41,9 @@ import { FINANCIAL_STATEMENTS_CURRICULUM } from './curricula/financialStatements
 import { SOCIAL_ENTERPRISE_CURRICULUM } from './curricula/socialEnterprise';
 import { DIGITAL_SAFETY_CURRICULUM } from './curricula/digitalSafety';
 import { ANNUAL_PLANNING_CURRICULUM } from './curricula/annualPlanning';
+import { SUBSCRIPTION_CURRICULUM } from './curricula/subscriptionBusiness';
+import { DIGITAL_PRODUCTS_CURRICULUM } from './curricula/digitalProducts';
+import { REPUTATION_CRISIS_CURRICULUM } from './curricula/reputationCrisis';
 import { FOOD_BEVERAGE_CURRICULUM } from './curricula/foodBeverage';
 import { RETAIL_STORE_CURRICULUM } from './curricula/retailStore';
 import { PROCUREMENT_CURRICULUM } from './curricula/procurement';
@@ -1034,6 +1037,17 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'anggaran tahunan': ANNUAL_PLANNING_CURRICULUM,
   'target usaha': ANNUAL_PLANNING_CURRICULUM,
   'perencanaan skenario': ANNUAL_PLANNING_CURRICULUM,
+  'bisnis langganan: pendapatan berulang yang sehat': SUBSCRIPTION_CURRICULUM,
+  'bisnis langganan': SUBSCRIPTION_CURRICULUM,
+  'langganan': SUBSCRIPTION_CURRICULUM,
+  'pendapatan berulang': SUBSCRIPTION_CURRICULUM,
+  'produk digital: templat, panduan, dan kelas daring': DIGITAL_PRODUCTS_CURRICULUM,
+  'produk digital': DIGITAL_PRODUCTS_CURRICULUM,
+  'templat': DIGITAL_PRODUCTS_CURRICULUM,
+  'kelas daring': DIGITAL_PRODUCTS_CURRICULUM,
+  'krisis reputasi dan ulasan: menanggapi dengan tenang dan jujur': REPUTATION_CRISIS_CURRICULUM,
+  'krisis reputasi': REPUTATION_CRISIS_CURRICULUM,
+  'ulasan buruk': REPUTATION_CRISIS_CURRICULUM,
   'usaha kuliner: menu, biaya, dan dapur yang sehat': FOOD_BEVERAGE_CURRICULUM,
   'usaha kuliner': FOOD_BEVERAGE_CURRICULUM,
   'food cost': FOOD_BEVERAGE_CURRICULUM,

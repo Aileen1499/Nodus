@@ -329,3 +329,19 @@ Umum: semua angka adalah ilustrasi hitung; tidak ada nama ekspedisi, platform, a
 ### Kesalahan Umum Usaha Kecil (pk-1 … pk-8)
 - Hitungan diperiksa: 6-5=1 juta; harga 40.000 vs biaya penuh 42.000 = rugi 2.000; kontribusi 10x0,4=4 juta, 4-8=-4 juta; kas 5-8-2=-5; 7/10=70%; kontribusi 1 juta - biaya 2 juta = -1 juta.
 - Semua contoh rekaan; tidak menyebut perusahaan, tokoh, atau kasus nyata. Sebagian tumpang tindih dengan Manajemen Risiko, Pengambilan Keputusan, dan Kas & Piutang. Belum ditinjau pakar.
+
+## Tiga jalur baru (Desember 2026): Bisnis Langganan, Produk Digital, Krisis Reputasi
+
+Umum: semua angka adalah ilustrasi hitung; tidak ada nama platform, tarif, atau kasus nyata. Jalur dipilih tanpa arahan topik karena pemilik sedang sibuk.
+
+### Bisnis Langganan (sb-1 … sb-8)
+- Hitungan diperiksa: 100.000-60.000=40.000; 200x100.000=20 juta; 10/200=5% churn, umur 20 bulan; 40.000x20=800.000; 25/100=25%, 1 juta/25=40.000; 200→300=+50%.
+- Perpanjangan otomatis harus transparan dan mudah dibatalkan; ketentuan kontrak/konsumen ke advokat.
+
+### Produk Digital (dg-1 … dg-8)
+- Hitungan diperiksa: 60+20=80 jam x 100.000=8 juta; 8 juta/100.000=80 penjualan; 5% x 500=25 pembeli x 100.000=2,5 juta; 20% x 25=5 x 300.000=1,5 juta.
+- Lisensi/hak cipta tanpa nasihat hukum; menolak klaim stok/hitung mundur palsu dan produk umpan; pajak dan IP ke konsultan/advokat.
+
+### Krisis Reputasi dan Ulasan (rk-1 … rk-8)
+- Hitungan diperiksa: 20/40=50%; 4,3-3,8=0,5.
+- Menolak ulasan palsu, ancaman, dan membuka data pengulas; tuduhan/pencemaran nama baik ke advokat. Belum ditinjau pakar.
