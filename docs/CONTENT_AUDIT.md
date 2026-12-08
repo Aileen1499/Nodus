@@ -313,3 +313,19 @@ Umum: semua angka adalah ilustrasi hitung; komisi dan tarif adalah angka rekaan.
 ### Usaha Les dan Kursus (pd-1 … pd-8)
 - Hitungan diperiksa: 6x50.000=300.000 vs privat 150.000; 4/40=10%, rata-rata bertahan 1/0,10=10 bulan, nilai seumur murid 10x200.000=2 juta; kontribusi 300.000-100.000=200.000.
 - Pelajaran perlindungan anak menekankan pencegahan (ruang terbuka, jalur laporan) dan melibatkan pihak berwenang bila ada dugaan kekerasan; klaim "dijamin lulus", afiliasi palsu, dan penggandaan materi berhak cipta ditolak; hubungan kerja pengajar diarahkan ke advokat. Belum ditinjau pakar; pelajaran perlindungan anak sebaiknya ditinjau ahli.
+
+## Tiga jalur baru (Desember 2026): Logistik & Pengiriman, Bazar & Event, Kesalahan Umum Usaha Kecil
+
+Umum: semua angka adalah ilustrasi hitung; tidak ada nama ekspedisi, platform, acara, tarif, atau kasus nyata. Jalur dipilih tanpa arahan topik karena pemilik sedang sibuk.
+
+### Logistik dan Pengiriman (lg-1 … lg-8)
+- Hitungan diperiksa: 500x10.000=5 juta, laba kotor 15 juta - 5 juta = 10 juta; kerusakan 2% x 1.000 = 20 paket x 100.000 = 2 juta, 0,5% = 500.000, penghematan 1,5 juta - 800.000 = 700.000; COD 20/200=10%, 24.000x20=480.000; 190/200=95%; 6.000+3.000+4.000=13.000.
+- Tumpang tindih sebagian dengan jalur E-commerce (pelajaran logistik). Pelajaran COD melarang mengancam atau mempermalukan pelanggan; hak konsumen dan retur mengikuti aturan berlaku; sengketa besar ke advokat.
+
+### Bazar dan Event (bz-1 … bz-8)
+- Hitungan diperiksa: biaya 2,2 juta / laba 20.000 = 110 unit; 1.000x3%=30 pembeli, x2=60, +20%=72; penjualan 6 juta - HPP 3 juta - biaya 2,2 juta = 800.000; 6/40=15%.
+- Kontak pengunjung hanya dengan izin dan tujuan jelas; aturan data pribadi dan pesan komersial diarahkan ke advokat; klaim khasiat berlebihan dan pemaksaan ditolak.
+
+### Kesalahan Umum Usaha Kecil (pk-1 … pk-8)
+- Hitungan diperiksa: 6-5=1 juta; harga 40.000 vs biaya penuh 42.000 = rugi 2.000; kontribusi 10x0,4=4 juta, 4-8=-4 juta; kas 5-8-2=-5; 7/10=70%; kontribusi 1 juta - biaya 2 juta = -1 juta.
+- Semua contoh rekaan; tidak menyebut perusahaan, tokoh, atau kasus nyata. Sebagian tumpang tindih dengan Manajemen Risiko, Pengambilan Keputusan, dan Kas & Piutang. Belum ditinjau pakar.

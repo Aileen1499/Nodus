@@ -58,6 +58,8 @@ const TRACK_GROUPS = [
     { id: 'curriculum-fashion-produk-kreatif', label: 'Fashion & Kreatif' },
     { id: 'curriculum-penginapan-wisata-lokal', label: 'Penginapan & Wisata' },
     { id: 'curriculum-usaha-les-kursus', label: 'Les & Kursus' },
+    { id: 'curriculum-logistik-pengiriman', label: 'Logistik & Kirim' },
+    { id: 'curriculum-bazar-event', label: 'Bazar & Event' },
     { id: 'curriculum-kemitraan-distribusi', label: 'Kemitraan Distribusi' },
     { id: 'curriculum-usaha-sosial-komunitas', label: 'Usaha Sosial' },
     { id: 'curriculum-negosiasi-penjualan-b2b', label: 'Negosiasi & Sales' },
@@ -93,6 +95,7 @@ const TRACK_GROUPS = [
   { title: 'Risiko dan karier', tracks: [
     { id: 'curriculum-manajemen-risiko', label: 'Manajemen Risiko' },
     { id: 'curriculum-keamanan-digital-usaha', label: 'Keamanan Digital' },
+    { id: 'curriculum-kesalahan-umum-usaha-kecil', label: 'Kesalahan Umum' },
     { id: 'curriculum-keputusan-bisnis', label: 'Pengambilan Keputusan' },
     { id: 'curriculum-berpikir-sistem', label: 'Berpikir Sistem' },
     { id: 'curriculum-asuransi-usaha', label: 'Asuransi Usaha' },

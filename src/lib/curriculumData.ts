@@ -49,6 +49,9 @@ import { AGRIBUSINESS_CURRICULUM } from './curricula/agribusiness';
 import { FASHION_CRAFT_CURRICULUM } from './curricula/fashionCraft';
 import { LODGING_TOURISM_CURRICULUM } from './curricula/lodgingTourism';
 import { TUTORING_CURRICULUM } from './curricula/tutoring';
+import { LOGISTICS_CURRICULUM } from './curricula/logistics';
+import { BAZAAR_EVENTS_CURRICULUM } from './curricula/bazaarEvents';
+import { COMMON_MISTAKES_CURRICULUM } from './curricula/commonMistakes';
 import { OPERATIONS_CURRICULUM } from './curricula/operations';
 import { NEGOTIATION_CURRICULUM } from './curricula/negotiation';
 import { LOKAL_CURRICULUM } from './curricula/lokal';
@@ -1065,6 +1068,18 @@ export const ALL_CURRICULA: Record<string, MindmapData> = {
   'usaha les': TUTORING_CURRICULUM,
   'bimbingan belajar': TUTORING_CURRICULUM,
   'kursus': TUTORING_CURRICULUM,
+  'logistik dan pengiriman: dari pesanan sampai di tangan pelanggan': LOGISTICS_CURRICULUM,
+  'logistik': LOGISTICS_CURRICULUM,
+  'pengiriman': LOGISTICS_CURRICULUM,
+  'ongkir': LOGISTICS_CURRICULUM,
+  'cod': LOGISTICS_CURRICULUM,
+  'bazar dan event: berjualan langsung yang menguntungkan': BAZAAR_EVENTS_CURRICULUM,
+  'bazar': BAZAAR_EVENTS_CURRICULUM,
+  'pameran': BAZAAR_EVENTS_CURRICULUM,
+  'event': BAZAAR_EVENTS_CURRICULUM,
+  'kesalahan umum usaha kecil: mengenali pola sebelum terlambat': COMMON_MISTAKES_CURRICULUM,
+  'kesalahan umum': COMMON_MISTAKES_CURRICULUM,
+  'biaya hangus': COMMON_MISTAKES_CURRICULUM,
   'literasi ai untuk pemilik usaha: memakai asisten ai dengan cermat': AI_LITERACY_CURRICULUM,
   'literasi ai': AI_LITERACY_CURRICULUM,
   'asisten ai': AI_LITERACY_CURRICULUM,
