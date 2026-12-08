@@ -4,6 +4,7 @@ import { UserProvider, useUser } from './context/UserContext';
 import { ThemeProvider } from './context/ThemeContext';
 import { AuthProvider } from './context/AuthContext';
 import { Header } from './components/common/Header';
+import { LoadingFallback } from './components/common/LoadingFallback';
 import { BottomNav, NavTab } from './components/common/BottomNav';
 import { MindmapCanvas } from './components/mindmap/MindmapCanvas';
 import { MicroReaderSheet } from './components/reader/MicroReaderSheet';
@@ -254,7 +255,7 @@ const AppContent: React.FC = () => {
 
       {/* Arena (full screen) */}
       {isQuizHubOpen && (
-        <Suspense fallback={null}><ArenaView
+        <Suspense fallback={<LoadingFallback />}><ArenaView
           data={currentMindmap}
           onClose={() => {
             setIsQuizHubOpen(false);
@@ -287,7 +288,7 @@ const AppContent: React.FC = () => {
           setActiveReaderNode(node);
         };
         return (
-          <Suspense fallback={null}><QuizEngine
+          <Suspense fallback={<LoadingFallback />}><QuizEngine
             key={quizNode.id}
             node={quizNode}
             onClose={() => setActiveQuizNode(null)}
@@ -302,7 +303,7 @@ const AppContent: React.FC = () => {
 
       {/* Kurikulum (full screen) */}
       {isExploreOpen && (
-        <Suspense fallback={null}><ExploreModal
+        <Suspense fallback={<LoadingFallback />}><ExploreModal
           onClose={() => {
             setIsExploreOpen(false);
             setActiveTab('map');
@@ -334,7 +335,7 @@ const AppContent: React.FC = () => {
 
       {/* Profile & Achievements Modal */}
       {isProfileOpen && (
-        <Suspense fallback={null}><ProfileModal
+        <Suspense fallback={<LoadingFallback />}><ProfileModal
           onOpenAuth={() => setIsAuthOpen(true)}
           onClose={() => {
             setIsProfileOpen(false);
@@ -357,7 +358,7 @@ const AppContent: React.FC = () => {
       {lock && <ProLockSheet reason={lock} onClose={() => setLock(null)} onSeePlans={() => { const r = lock; setLock(null); openPaywall(r); }} />}
 
       {paywall.open && (
-        <Suspense fallback={null}><PlansView
+        <Suspense fallback={<LoadingFallback />}><PlansView
           reason={paywall.reason}
           onClose={() => setPaywall({ open: false, reason: 'manual' })}
           onOpenLegal={setLegal}

@@ -26,7 +26,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({ activeTab, onChangeTab, ba
       className="pointer-events-none fixed inset-x-0 z-[55] mx-auto w-[92%] max-w-md select-none"
       style={{ bottom: 'calc(env(safe-area-inset-bottom, 0px) + 14px)' }}
     >
-      <nav className="pointer-events-auto flex items-center justify-between rounded-full bg-[#151517] p-1.5 shadow-float ring-1 ring-white/10" role="navigation" aria-label="Navigasi utama">
+      <nav className="pointer-events-auto flex items-center justify-between rounded-full bg-[#151517]/95 p-1.5 shadow-float ring-1 ring-white/10 backdrop-blur-xl" role="navigation" aria-label="Navigasi utama">
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeTab === item.id;
@@ -35,8 +35,8 @@ export const BottomNav: React.FC<BottomNavProps> = ({ activeTab, onChangeTab, ba
               key={item.id}
               onClick={() => onChangeTab(item.id)}
               aria-current={isActive ? 'page' : undefined}
-              className={`flex flex-1 flex-col items-center justify-center gap-1 rounded-full py-2 transition-colors ${
-                isActive ? 'bg-[#E3A63A] text-[#151517]' : 'text-slate-300 hover:text-white'
+              className={`flex flex-1 flex-col items-center justify-center gap-1 rounded-full py-2 transition-all duration-200 ${
+                isActive ? 'bg-[#E3A63A] text-[#151517] shadow-[0_6px_16px_-6px_rgba(227,166,58,0.7)]' : 'text-slate-300 hover:text-white active:scale-95'
               }`}
             >
               <span className="relative">
